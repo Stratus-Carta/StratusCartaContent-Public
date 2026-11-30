@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>DocGen</members>
+        <name>DocumentGenerationSetting</name>
+    </types>
+    <types>
+        <members>Quote_Document_from_Word_Template</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Quote.Document_Generation</members>
+        <name>QuickAction</name>
+    </types>
+    <version>68.0</version>
+</Package>

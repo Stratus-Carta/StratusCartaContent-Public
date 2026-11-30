@@ -1,0 +1,26 @@
+##### 1900 lines 0Q0a3004ehH3c4GCAR
+WAIT | idle after 40 s
+=== Calc + sync (Reprice All on synced quote) (1900 lines) 
+UI  | Clicked Reprice All                           | 17:07:48.00  |    0.00 s
+UI  | Progress bar shown                            | 17:07:48.53  |    0.54 s
+UI  | UI: screen free (progress bar gone)           | 17:07:51.14  |    3.14 s
+SYS | click|17:07:48
+SYS | Quote lines written|1900|17:07:58|17:08:04|16
+SYS | Quote header updated|1|17:08:08|17:08:08|20
+SYS | Opp products updated|1900|17:08:11|17:08:27|39
+SYS | Opportunity updated (synced quote this quote, Amount 192000.00)|1|17:08:27|17:08:27|39
+SYS | Background job PSTBaseJob (Completed)|1|17:07:49|17:08:08|20
+SYS | Background job PSTPrice (Completed)|1|17:07:53|17:07:55|7
+SYS | Background job PSTPersist (Completed)|1|17:07:55|17:08:08|20
+SYS | Background job QuoteToOpportunitySync (Completed)|1|17:08:09|17:08:27|39
+=== order_test.py
+UI|Clicked Create Order|17:09:04.81|0.00
+UI|Wizard shown|17:09:08.07|3.25
+UI|Clicked Next|17:09:08.57|3.76
+UI|Screen free (wizard closed)|17:09:13.84|9.03
+WAIT | idle after 14 s
+SYS | click|17:09:08
+SYS | Order created (00000992)|1|17:09:13|17:09:13|5
+SYS | Order products created|1900|17:09:13|17:09:23|15
+SYS | Background job QuoteToOrderJob (Completed)|1|17:09:13|17:09:24|16
+##### DONE 1900

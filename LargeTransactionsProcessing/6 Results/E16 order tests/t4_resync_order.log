@@ -1,0 +1,12 @@
+##### 1900 lines 0Q0a3004ehH3c4GCAR
+=== sync (1900 lines) SCRIPT ERROR: Locator.click: Timeout 30000ms exceeded.
+=== order_test.py
+UI|Clicked Create Order|21:49:13.13|0.00
+UI|Wizard shown|21:49:15.16|2.03
+UI|Clicked Next|21:49:15.51|2.38
+UI|Toast|21:49:18.44|5.31
+UI|Screen free (wizard closed)|21:49:18.88|5.75
+MSG| Error notification. We couldn’t create an order from your quote because it’s currently syncing with its opportunity and has uncommitted changes. Wait for the sync to complete, then try again. Press Co
+WAIT | idle after 15 s
+SYS | click|21:49:15
+##### DONE 1900

@@ -1,0 +1,130 @@
+##### 10 lines 0Q0a3004eV35YQyCQM
+ROWS|11
+UI|Clicked Generate PDF Document|08:59:17.37|0.00
+UI|UI: Document Editor preview shown|08:59:24.51|7.15
+UI|Clicked Create PDF|08:59:26.57|9.21
+UI|Message: Success notification. Your request to create a PDF is being processed.|08:59:27.26|9.89
+MSG| Success notification. Your request to create a PDF is being processed.
+SYS|PDF file saved (Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 10_Default Quote Template_V2.pdf, 77942 bytes)|08:59:32|6
+PDF|pages 3|product rows 10|expected 10
+##### DONE 10
+##### 150 lines 0Q0a3004eV39ka0CQA
+ROWS|151
+UI|Clicked Generate PDF Document|09:00:33.00|0.00
+UI|UI: Document Editor preview shown|09:00:35.79|2.80
+UI|Clicked Create PDF|09:00:37.90|4.90
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:00:38.80|5.80
+MSG| Success notification. Your request to create a PDF is being processed.
+SYS|PDF file saved (Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 150_Default Quote Template_V2.pdf, 378505 bytes)|09:00:44|7
+PDF|pages 13|product rows 150|expected 150
+##### DONE 150
+##### 200 lines 0Q0a3004eV3Dwj2CQC
+ROWS|201
+UI|Clicked Generate PDF Document|09:01:47.55|0.00
+UI|UI: Document Editor preview shown|09:01:50.65|3.10
+UI|Clicked Create PDF|09:01:52.80|5.25
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:01:53.63|6.08
+MSG| Success notification. Your request to create a PDF is being processed.
+SYS|PDF file saved (Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 200_Default Quote Template_V2.pdf, 488026 bytes)|09:02:01|9
+PDF|pages 17|product rows 200|expected 200
+##### DONE 200
+##### 500 lines 0Q0a3004eV3I8s4CQC
+ROWS|501
+UI|Clicked Generate PDF Document|09:02:59.24|0.00
+UI|UI: Document Editor preview shown|09:03:02.22|2.98
+UI|Clicked Create PDF|09:03:04.36|5.12
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:03:04.89|5.65
+MSG| Success notification. Your request to create a PDF is being processed.
+SYS|PDF file saved (Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 500_Default Quote Template_V2.pdf, 1140602 bytes)|09:03:29|25
+PDF|pages 40|product rows 500|expected 500
+##### DONE 500
+##### 1000 lines 0Q0a3004eV3ML16CQG
+ROWS|1001
+UI|Clicked Generate PDF Document|09:04:17.19|0.00
+UI|UI: Document Editor preview shown|09:04:22.11|4.92
+UI|Clicked Create PDF|09:04:24.21|7.03
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:04:24.83|7.64
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:04:31|7
+##### DONE 1000
+##### 1100 lines 0Q0a3004eV3QXA8CQO
+ROWS|1101
+UI|Clicked Generate PDF Document|09:05:29.64|0.00
+UI|UI: Document Editor preview shown|09:05:33.73|4.09
+UI|Clicked Create PDF|09:05:35.86|6.22
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:05:36.56|6.92
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:05:41|6
+##### DONE 1100
+##### 1500 lines 0Q0a3004eV3UjJACQ0
+ROWS|1501
+UI|Clicked Generate PDF Document|09:06:50.45|0.00
+UI|UI: Document Editor preview shown|09:06:56.21|5.77
+UI|Clicked Create PDF|09:06:58.33|7.88
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:06:59.08|8.63
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:07:05|7
+##### DONE 1500
+##### 1700 lines 0Q0a3004eV3YvSCCQ0
+ROWS|1701
+UI|Clicked Generate PDF Document|09:07:57.57|0.00
+UI|UI: Document Editor preview shown|09:08:02.83|5.26
+UI|Clicked Create PDF|09:08:04.98|7.41
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:08:05.84|8.27
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:08:12|8
+##### DONE 1700
+##### 1900 lines 0Q0a3004eV3d7bECQQ
+ROWS|1901
+UI|Clicked Generate PDF Document|09:09:07.49|0.00
+UI|UI: Document Editor preview shown|09:09:12.27|4.79
+UI|Clicked Create PDF|09:09:14.43|6.95
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:09:15.18|7.70
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:09:21|7
+##### DONE 1900
+##### 2000 lines 0Q0a3004eV3hJkGCQU
+ROWS|2001
+UI|Clicked Generate PDF Document|09:10:21.23|0.00
+UI|UI: Document Editor preview shown|09:10:27.55|6.31
+UI|Clicked Create PDF|09:10:29.63|8.40
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:10:30.32|9.09
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:10:36|7
+##### DONE 2000
+##### 3000 lines 0Q0a3004eV3lVtICQU
+ROWS|2001
+UI|Clicked Generate PDF Document|09:11:29.04|0.00
+UI|UI: Document Editor preview shown|09:11:34.28|5.24
+UI|Clicked Create PDF|09:11:36.35|7.31
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:11:37.08|8.04
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:11:43|7
+##### DONE 3000
+##### 8000 lines 0Q0a3004eV3pi2KCQQ
+ROWS|2001
+UI|Clicked Generate PDF Document|09:12:44.09|0.00
+UI|UI: Document Editor preview shown|09:12:50.71|6.62
+UI|Clicked Create PDF|09:12:52.80|8.71
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:12:53.54|9.45
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:13:00|8
+##### DONE 8000
+##### 15000 lines 0Q0a3004eV3tuBMCQY
+ROWS|2001
+UI|Clicked Generate PDF Document|09:13:56.00|0.00
+UI|UI: Document Editor preview shown|09:14:02.07|6.07
+UI|Clicked Create PDF|09:14:04.13|8.13
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:14:04.99|8.99
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:14:11|7
+##### DONE 15000
+##### 16000 lines 0Q0a3004eV3y6KOCQY
+ROWS|2001
+UI|Clicked Generate PDF Document|09:15:05.20|0.00
+UI|UI: Document Editor preview shown|09:15:10.28|5.08
+UI|Clicked Create PDF|09:15:12.39|7.19
+UI|Message: Success notification. Your request to create a PDF is being processed.|09:15:12.97|7.77
+MSG| Success notification. Your request to create a PDF is being processed.
+RESULT|PDF failed|09:15:19|7
+##### DONE 16000

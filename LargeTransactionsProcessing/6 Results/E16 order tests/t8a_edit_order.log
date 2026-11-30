@@ -1,0 +1,28 @@
+##### 1900 lines 0Q0a3004ehH3c4GCAR
+=== edit_test.py
+UI|Clicked Save|21:57:25.15|0.00
+UI|20 items selected; Quantity 1 -> 2 on 18 visible rows|21:57:25.14|-0.00
+UI|Message: Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE ORDER TES|21:57:53.40|28.26
+UI|Screen free (updated message + progress bar gone)|21:57:53.40|28.26
+MSG| Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE ORDER TEST - 1900" was updated.
+WAIT | idle after 75 s
+SYS | click|21:57:25
+SYS | Quote lines written|1900|21:57:38|21:57:48|23
+SYS | Quote header updated|1|21:59:03|21:59:03|98
+SYS | Opp products created|1900|21:57:57|21:58:03|38
+SYS | Opportunity updated (synced quote this quote, Amount 192000.00)|1|21:58:03|21:58:03|38
+SYS | Background job PSTBaseJob (Completed)|1|21:57:26|21:57:52|27
+SYS | Background job PSTConfig (Completed)|1|21:57:28|21:57:32|7
+SYS | Background job PSTPrice (Completed)|1|21:57:32|21:57:35|10
+SYS | Background job PSTPersist (Completed)|1|21:57:35|21:57:52|27
+SYS | Background job QuoteToOpportunitySync (Completed)|1|21:57:57|21:58:03|38
+=== order_test.py
+UI|Clicked Create Order|21:59:44.52|0.00
+UI|Wizard shown|21:59:47.09|2.57
+UI|Clicked Next|21:59:47.44|2.92
+UI|Toast|21:59:49.96|5.44
+UI|Screen free (wizard closed)|21:59:50.41|5.89
+MSG| Error notification. We couldn’t create an order from your quote because it’s currently syncing with its opportunity and has uncommitted changes. Wait for the sync to complete, then try again. Press Co
+WAIT | idle after 13 s
+SYS | click|21:59:47
+##### DONE 1900

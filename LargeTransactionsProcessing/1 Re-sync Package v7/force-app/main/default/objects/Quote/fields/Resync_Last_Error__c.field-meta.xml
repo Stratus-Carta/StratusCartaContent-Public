@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resync_Last_Error__c</fullName>
+    <description>Error from the last clean re-sync, or blank if it worked. The background job always shows Completed in Apex Jobs, so check here.</description>
+    <label>Re-sync Last Error</label>
+    <length>32768</length>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

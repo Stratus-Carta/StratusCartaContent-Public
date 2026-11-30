@@ -1,0 +1,11 @@
+##### 8000 lines 0Q0a3004eV3pi2KCQQ
+=== order_test.py
+UI|Clicked Create Order|21:21:18.06|0.00
+UI|Wizard shown|21:21:21.04|2.98
+UI|Clicked Next|21:21:21.38|3.32
+UI|Toast|21:21:26.15|8.09
+UI|Screen free (wizard closed)|21:21:26.55|8.50
+MSG| Error notification. We couldn’t create an order from your quote because it’s currently syncing with its opportunity and has uncommitted changes. Wait for the sync to complete, then try again. Press Co
+WAIT | idle after 15 s
+SYS | click|21:21:21
+##### DONE 8000

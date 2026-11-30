@@ -1,0 +1,14 @@
+##### 1900 lines 0Q0a3004ehH3c4GCAR
+=== order_test.py
+UI|Clicked Create Order|21:55:17.80|0.00
+UI|Wizard shown|21:55:19.75|1.95
+UI|Clicked Next|21:55:20.10|2.30
+UI|Toast|21:55:26.04|8.24
+UI|Screen free (wizard closed)|21:55:26.05|8.25
+MSG| Success notification. Order 00000989 created. Press Command + F6 to navigate to the next toast notification or focusable region. Close
+WAIT | idle after 14 s
+SYS | click|21:55:20
+SYS | Order created (00000989)|1|21:55:25|21:55:25|5
+SYS | Order products created|1900|21:55:25|21:55:42|22
+SYS | Background job QuoteToOrderJob (Completed)|1|21:55:25|21:55:44|24
+##### DONE 1900
