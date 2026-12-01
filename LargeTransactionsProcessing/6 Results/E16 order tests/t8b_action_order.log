@@ -1,0 +1,12 @@
+##### 1900 lines 0Q0a3004ehH3c4GCAR
+=== order_test.py
+UI|Clicked Create Order|22:01:29.72|0.00
+UI|Wizard shown|22:01:32.77|3.04
+UI|Clicked Next|22:01:33.13|3.41
+UI|Screen free (wizard closed)|22:01:37.16|7.44
+WAIT | idle after 13 s
+SYS | click|22:01:33
+SYS | Order created (00000990)|1|22:01:36|22:01:36|3
+SYS | Order products created|1900|22:01:36|22:01:50|17
+SYS | Background job QuoteToOrderJob (Completed)|1|22:01:36|22:01:52|19
+##### DONE 1900

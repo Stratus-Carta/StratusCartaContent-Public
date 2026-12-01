@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Opens the Quote Document from Word Template flow: pick a Word template, and the PDF is attached to the quote&apos;s Notes &amp; Attachments.</description>
+    <flowDefinition>Quote_Document_from_Word_Template</flowDefinition>
+    <label>Document Generation</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

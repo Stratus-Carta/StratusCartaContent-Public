@@ -1,0 +1,22 @@
+##### 1900 lines 0Q0a3004ehH3c4GCAR
+WAIT | idle after 23 s
+=== Calc + sync (Reprice All on synced quote) (1900 lines) 
+UI  | Clicked Reprice All                           | 21:45:56.91  |    0.00 s
+UI  | Progress bar shown                            | 21:45:57.31  |    0.40 s
+UI  | UI: screen free (progress bar gone)           | 21:45:58.43  |    1.52 s
+SYS | click|21:45:56
+SYS | Quote lines written|1900|21:46:06|21:46:11|15
+SYS | Quote header updated|1|21:46:15|21:46:15|19
+SYS | Background job PSTBaseJob (Completed)|1|21:45:58|21:46:15|19
+SYS | Background job PSTPrice (Completed)|1|21:46:00|21:46:03|7
+SYS | Background job PSTPersist (Completed)|1|21:46:03|21:46:15|19
+=== order_test.py
+UI|Clicked Create Order|21:46:50.66|0.00
+UI|Wizard shown|21:46:54.69|4.03
+UI|Clicked Next|21:46:55.05|4.38
+UI|Toast|21:46:57.63|6.97
+UI|Screen free (wizard closed)|21:46:57.84|7.18
+MSG| Error notification. We couldn’t create an order from your quote because it’s currently syncing with its opportunity and has uncommitted changes. Wait for the sync to complete, then try again. Press Co
+WAIT | idle after 15 s
+SYS | click|21:46:55
+##### DONE 1900

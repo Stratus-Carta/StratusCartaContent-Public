@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Read and edit access to the four Quote re-sync fields used by the Quote Re-sync flows and QuoteCleanResync.</description>
+    <label>Quote Re-sync Fields</label>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Quote.Resync_In_Progress__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Quote.Resync_Requested_At__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Quote.Resync_Last_Error__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Quote.Resync_Pending__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+</PermissionSet>

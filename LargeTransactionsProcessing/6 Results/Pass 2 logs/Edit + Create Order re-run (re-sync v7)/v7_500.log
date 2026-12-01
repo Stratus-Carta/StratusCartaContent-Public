@@ -1,0 +1,32 @@
+##### 500 lines 0Q0a3004eV3I8s4CQC
+=== edit_test.py
+UI|Clicked Save|17:23:44.26|0.00
+UI|20 items selected; Quantity 2 -> 3 on 18 visible rows|17:23:44.26|-0.00
+UI|Message: Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 500|17:23:55.35|11.09
+UI|Screen free (updated message + progress bar gone)|17:23:55.35|11.09
+MSG| Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 500" was updated.
+WAIT | idle after 54 s
+SYS | click|17:23:44
+SYS | Quote lines written|500|17:23:52|17:23:53|9
+SYS | Quote header updated|1|17:24:58|17:24:58|74
+SYS | Opp products created|500|17:23:57|17:23:58|14
+SYS | Opportunity updated (synced quote this quote, Amount 54000.00)|1|17:24:58|17:24:58|74
+SYS | Background job PSTBaseJob (Completed)|1|17:23:45|17:23:55|11
+SYS | Background job PSTConfig (Completed)|1|17:23:47|17:23:49|5
+SYS | Background job PSTPrice (Completed)|1|17:23:49|17:23:50|6
+SYS | Background job PSTPersist (Completed)|1|17:23:50|17:23:55|11
+SYS | Background job QuoteToOpportunitySync (Completed)|1|17:23:57|17:23:58|14
+SYS | Background job QuoteToOpportunitySync (Completed)|1|17:24:58|17:24:58|74
+=== order_test.py
+UI|Clicked Create Order|17:25:32.08|0.00
+UI|Wizard shown|17:25:34.16|2.07
+UI|Clicked Next|17:25:34.51|2.43
+UI|Toast|17:25:37.13|5.05
+UI|Screen free (wizard closed)|17:25:37.34|5.25
+MSG| Success notification. Order 00000997 created. Press Command + F6 to navigate to the next toast notification or focusable region. Close
+WAIT | idle after 15 s
+SYS | click|17:25:34
+SYS | Order created (00000997)|1|17:25:36|17:25:36|2
+SYS | Order products created|500|17:25:36|17:25:39|5
+SYS | Background job QuoteToOrderJob (Completed)|1|17:25:36|17:25:40|6
+##### DONE 500

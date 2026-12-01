@@ -1,0 +1,4 @@
+Pass,Lines,Quote Id,Test,Date,First page shown (s),All pages loaded (s),Line rows in preview,Pages,Result,Notes
+Pass 2,500,0Q0a3004eV3I8s4CQC,Preview PDF (Document Builder),12/11/2026,4.32,24,500 of 500,,Passed,Pages load as you scroll
+Pass 2,1000,0Q0a3004eV3ML16CQG,Preview PDF (Document Builder),12/11/2026,5.41,76,1000 of 1000,,Passed,Create PDF of the same quote fails (E23)
+Pass 2,15000,0Q0a3004eV3tuBMCQY,Preview PDF (Document Builder),12/11/2026,6.75,421,2000 of 15000,155,Truncated,No error; preview ends after 2000 lines but Grand Total shows the full £1504100. Create PDF fails (E23)

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resync_Requested_At__c</fullName>
+    <description>When the last clean re-sync was requested. A lock older than 15 minutes is ignored, so a failed job can't block re-syncs for good.</description>
+    <label>Re-sync Requested At</label>
+    <required>false</required>
+    <type>DateTime</type>
+</CustomField>

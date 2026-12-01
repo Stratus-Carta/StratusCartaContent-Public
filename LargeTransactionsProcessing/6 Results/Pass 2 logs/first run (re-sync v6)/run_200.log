@@ -1,0 +1,93 @@
+##### 200 lines 0Q0a3004eV3Dwj2CQC
+=== Lines load (200 lines) 
+UI  | Clicked / page requested                      | 19:15:22.62  |    0.00 s
+UI  | UI: line rows on screen                       | 19:15:25.85  |    3.23 s
+WAIT | idle after 13 s
+=== Calculation (Reprice All) (200 lines) 
+UI  | Clicked Reprice All                           | 19:16:30.47  |    0.00 s
+UI  | Progress bar shown                            | 19:16:30.66  |    0.19 s
+UI  | UI: screen free (progress bar gone)           | 19:16:31.57  |    1.11 s
+SYS | click|19:16:30
+SYS | Quote lines written|200|19:16:36|19:16:36|6
+SYS | Quote header updated|1|19:16:36|19:16:36|6
+SYS | Background job PSTBaseJob (Completed)|1|19:16:31|19:16:37|7
+SYS | Background job PSTPrice (Completed)|1|19:16:33|19:16:34|4
+SYS | Background job PSTPersist (Completed)|1|19:16:34|19:16:37|7
+MSG | Dialog: Cancel and close Sync Quote If you continue, you’ll replace all opportunity products with the quote line items. After a quote is synced, opportunity products and quote line items are updated automatically. CancelContinue
+WAIT | idle after 16 s
+=== Opp sync (Initiate Sync) (200 lines) 
+UI  | Clicked Initiate Sync                         | 19:17:27.21  |    0.00 s
+UI  | Confirm dialog shown                          | 19:17:27.44  |    0.24 s
+UI  | Clicked Continue                              | 19:17:27.59  |    0.38 s
+UI  | UI: screen free (dialog closed, toast)        | 19:17:28.83  |    1.62 s
+UI  |   of which after Continue                     |              |    1.24 s
+MSG | Success notification. Quote Opportunity Sync is Initiated with AOT 16Pa3000LL5F9aa
+MSG | Success notification. Quote Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 200 was synced to its Opportunity
+SYS | click|19:17:27
+SYS | Quote header updated|1|19:17:28|19:17:28|1
+SYS | Opp products created|200|19:17:28|19:17:28|1
+SYS | Opportunity updated (synced quote this quote, Amount 20000.00)|1|19:17:29|19:17:29|2
+SYS | Background job QuoteToOpportunitySync (Completed)|1|19:17:28|19:17:29|2
+WAIT | idle after 14 s
+=== Calc + sync (Reprice All on synced quote) (200 lines) 
+UI  | Clicked Reprice All                           | 19:18:24.47  |    0.00 s
+UI  | Progress bar shown                            | 19:18:24.65  |    0.19 s
+UI  | UI: screen free (progress bar gone)           | 19:18:25.69  |    1.23 s
+SYS | click|19:18:24
+SYS | Quote lines written|200|19:18:30|19:18:30|6
+SYS | Quote header updated|1|19:18:32|19:18:32|8
+SYS | Background job PSTBaseJob (Completed)|1|19:18:25|19:18:32|8
+SYS | Background job PSTPrice (Completed)|1|19:18:27|19:18:28|4
+SYS | Background job PSTPersist (Completed)|1|19:18:28|19:18:31|7
+=== pdf_test.py
+UI|Clicked Create PDF|19:19:06.38|0.00
+UI|PDF generated (server response received)|19:19:11.88|5.50
+UI|UI: PDF preview shown|19:19:16.41|10.02
+UI|Clicked Save to Quote (not timed)|19:19:18.03|11.65
+UI|Message: PDF was saved successfully to quote.|19:19:20.23|13.85
+MSG| PDF was saved successfully to quote.
+WAIT | idle after 12 s
+SYS | click|19:19:18
+SYS | Quote document saved (Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 200_V1.pdf)|1|19:19:19|19:19:19|1
+=== clone_test.py
+UI|Clicked Deep Clone (menu)|19:20:12.02|0.00
+UI|Confirm dialog shown|19:20:12.17|0.15
+UI|Clicked Deep Clone (confirm)|19:20:14.39|2.37
+UI|Progress banner shown|19:20:14.48|2.46
+UI|Dialog closed|19:20:14.90|2.88
+UI|Message: Error notification. Your quote was not updated. "You can't clone this quote because the Cl|19:20:15.36|3.34
+UI|Progress banner gone|19:20:15.36|3.35
+UI|URL scarta18.lightning.force.com/lightning/r/Quote/0Q0a3004eV3Dwj2CQC/view|19:20:19.06|7.04
+UI|Screen free (banner gone + message)|19:20:15.36|0.98 after confirm|3.35 from menu click
+MSG| Error notification. Your quote was not updated. "You can't clone this quote because the Clone API doesn't support large transactions."
+WAIT | idle after 12 s
+SYS | click|19:20:14
+=== edit_test.py
+UI|Clicked Save|19:21:19.65|0.00
+UI|20 items selected; Quantity 1 -> 2 on 19 visible rows|19:21:19.65|-0.00
+UI|Message: Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 200|19:21:28.07|8.42
+UI|Message: Success notification. Quote Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 200 |19:21:30.57|10.92
+UI|Screen free (updated message + progress bar gone)|19:21:28.07|8.42
+MSG| Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 200" was updated.
+MSG| Success notification. Quote Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 200 was synced to its Opportunity
+WAIT | idle after 51 s
+SYS | click|19:21:19
+SYS | Quote lines written|200|19:21:26|19:21:26|7
+SYS | Quote header updated|1|19:22:30|19:22:30|71
+SYS | Opp products created|200|19:21:30|19:21:30|11
+SYS | Opportunity updated (synced quote this quote, Amount 22000.00)|1|19:21:30|19:21:30|11
+SYS | Background job PSTBaseJob (Completed)|1|19:21:20|19:21:28|9
+SYS | Background job PSTConfig (Completed)|1|19:21:21|19:21:23|4
+SYS | Background job PSTPrice (Completed)|1|19:21:23|19:21:25|6
+SYS | Background job PSTPersist (Completed)|1|19:21:25|19:21:28|9
+SYS | Background job QuoteToOpportunitySync (Completed)|1|19:21:29|19:21:30|11
+=== order_test.py
+UI|Clicked Create Order|19:23:03.16|0.00
+UI|Wizard shown|19:23:05.17|2.01
+UI|Clicked Next|19:23:05.51|2.35
+UI|Toast|19:23:06.99|3.83
+UI|Screen free (wizard closed)|19:23:07.26|4.10
+MSG| Error notification. We couldn’t create an order from your quote because it’s currently syncing with its opportunity and has uncommitted changes. Wait for the sync to complete, then try again. Press Co
+WAIT | idle after 14 s
+SYS | click|19:23:05
+##### DONE 200

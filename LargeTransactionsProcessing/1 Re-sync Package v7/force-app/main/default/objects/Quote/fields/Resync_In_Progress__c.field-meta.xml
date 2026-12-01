@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resync_In_Progress__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Lock for the clean re-sync. Set when a re-sync is requested, cleared once the sync has been started. Stops a second re-sync running at the same time.</description>
+    <label>Re-sync In Progress</label>
+    <type>Checkbox</type>
+</CustomField>

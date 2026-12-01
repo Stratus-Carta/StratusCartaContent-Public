@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Quote Re-sync: Clean Sync (after save)  -  step 2 of 2
+  Runs once each time step 1 ticks Re-sync In Progress. Calls the QuoteCleanResync Apex
+  action, which deletes the Opportunity products in the background and then runs
+  Sync Quote to Opportunity once, and finally clears the lock.
+-->
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Clean_Resync</name>
+        <label>Clean Re-sync Quote to Opportunity</label>
+        <locationX>176</locationX>
+        <locationY>287</locationY>
+        <actionName>QuoteCleanResync</actionName>
+        <actionType>apex</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>quoteId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </actionCalls>
+    <apiVersion>68.0</apiVersion>
+    <description>Step 2 of the clean re-sync. Deletes the Opportunity products, then syncs the quote once.</description>
+    <environments>Default</environments>
+    <interviewLabel>Quote Re-sync Clean Sync {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Quote Re-sync: Clean Sync</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Clean_Resync</targetReference>
+        </connector>
+        <filterFormula>AND(
+  ISCHANGED({!$Record.Resync_Requested_At__c}),
+  {!$Record.Resync_In_Progress__c}
+)</filterFormula>
+        <object>Quote</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

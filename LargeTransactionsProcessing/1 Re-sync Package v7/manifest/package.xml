@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Quote.Resync_In_Progress__c</members>
+        <members>Quote.Resync_Last_Error__c</members>
+        <members>Quote.Resync_Pending__c</members>
+        <members>Quote.Resync_Requested_At__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>QuoteCleanResync</members>
+        <members>QuoteCleanResyncTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>Quote_Resync_Request_Lock</members>
+        <members>Quote_Resync_Clean_Sync</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Quote_Resync_Fields</members>
+        <name>PermissionSet</name>
+    </types>
+    <version>68.0</version>
+</Package>

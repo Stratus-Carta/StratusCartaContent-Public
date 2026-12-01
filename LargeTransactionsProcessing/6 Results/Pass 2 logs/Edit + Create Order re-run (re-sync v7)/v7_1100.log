@@ -1,0 +1,30 @@
+##### 1100 lines 0Q0a3004eV3QXA8CQO
+=== edit_test.py
+UI|Clicked Save|17:35:01.16|0.00
+UI|20 items selected; Quantity 3 -> 4 on 18 visible rows|17:35:01.16|-0.00
+UI|Message: Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 110|17:35:16.32|15.16
+UI|Screen free (updated message + progress bar gone)|17:35:16.32|15.16
+MSG| Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1100" was updated.
+WAIT | idle after 53 s
+SYS | click|17:35:01
+SYS | Quote lines written|1100|17:35:10|17:35:15|14
+SYS | Quote header updated|1|17:36:18|17:36:18|77
+SYS | Opp products created|1100|17:35:18|17:35:21|20
+SYS | Opportunity updated (synced quote this quote, Amount 116000.00)|1|17:36:19|17:36:19|78
+SYS | Background job PSTBaseJob (Completed)|1|17:35:02|17:35:16|15
+SYS | Background job PSTConfig (Completed)|1|17:35:04|17:35:07|6
+SYS | Background job PSTPrice (Completed)|1|17:35:07|17:35:08|7
+SYS | Background job PSTPersist (Completed)|1|17:35:08|17:35:16|15
+SYS | Background job QuoteToOpportunitySync (Completed)|1|17:35:18|17:35:21|20
+SYS | Background job QuoteToOpportunitySync (Completed)|1|17:36:18|17:36:19|78
+=== order_test.py
+UI|Clicked Create Order|17:36:52.92|0.00
+UI|Wizard shown|17:36:55.76|2.84
+UI|Clicked Next|17:36:56.31|3.39
+UI|Screen free (wizard closed)|17:36:59.76|6.85
+WAIT | idle after 13 s
+SYS | click|17:36:56
+SYS | Order created (00000999)|1|17:36:59|17:36:59|3
+SYS | Order products created|1100|17:36:59|17:37:05|9
+SYS | Background job QuoteToOrderJob (Completed)|1|17:36:59|17:37:06|10
+##### DONE 1100

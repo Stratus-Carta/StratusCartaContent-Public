@@ -1,0 +1,28 @@
+##### 1500 lines 0Q0a3004eV3UjJACQ0
+WAIT | idle after 13 s
+=== calcsync_test.py
+UI|Clicked Save|17:16:57.81|0.00
+UI|Quote syncing (Cancel Sync shown): True|17:16:55.76|-2.05
+UI|First line only: Quantity 3 -> 4|17:16:57.81|-0.00
+UI|"Processing your request" shown|17:16:58.98|1.17
+UI|Message: Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 150|17:17:14.74|16.93
+UI|"Processing your request" gone|17:17:14.75|16.95
+UI|Message: Success notification. Quote Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1500|17:17:20.36|22.55
+UI|"was synced to its Opportunity" shown|17:17:20.38|22.57
+UI|Calculation done (screen free)|17:17:14.75|16.95
+UI|Sync done (synced message)|17:17:20.38|22.57
+MSG| Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1500" was updated.
+MSG| Success notification. Quote Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1500 was synced to its Opportunity
+WAIT | idle after 61 s
+SYS | click|17:16:57
+SYS | Quote lines written|1500|17:17:07|17:17:12|15
+SYS | Quote header updated|1|17:18:18|17:18:18|81
+SYS | Opp products created|1500|17:17:17|17:17:20|23
+SYS | Opportunity updated (synced quote this quote, Amount 154100.00)|1|17:18:19|17:18:19|82
+SYS | Background job PSTBaseJob (Completed)|1|17:16:59|17:17:14|17
+SYS | Background job PSTConfig (Completed)|1|17:17:00|17:17:02|5
+SYS | Background job PSTPrice (Completed)|1|17:17:02|17:17:04|7
+SYS | Background job PSTPersist (Completed)|1|17:17:04|17:17:14|17
+SYS | Background job QuoteToOpportunitySync (Completed)|1|17:17:16|17:17:20|23
+SYS | Background job QuoteToOpportunitySync (Completed)|1|17:18:18|17:18:19|82
+##### DONE 1500

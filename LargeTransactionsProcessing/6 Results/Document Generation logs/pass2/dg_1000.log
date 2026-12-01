@@ -1,0 +1,8 @@
+UI|Clicked Next|21:04:18.21|0.00
+UI|UI: flow finished, template screen shown again|21:04:19.07|0.85
+UI|DGP status InProgress|21:04:21.50|3.29
+UI|DGP status Success|21:04:26.41|8.20
+DGP|REQ-0010|created 21:04:18 (+0 s)|Success 21:04:23|estimated size 1065|large file False|statuses ['InProgress', 'Success']
+SYS|PDF file attached (Quote-00000253, 451505 bytes, on quote True)|21:04:23|5
+SYS|Document generation Success|21:04:23|5
+PDF|pages 35|product rows 1000|expected 1000|header total 104100

@@ -1,0 +1,26 @@
+##### calcsync 15000 0Q0a30057eXXarACAT
+WAIT | idle after 12 s
+UI|Clicked Save|21:27:08.60|0.00
+UI|Quote syncing (Cancel Sync shown): False|21:27:06.98|-1.61
+UI|First line only: Quantity 3 -> 4|21:27:08.60|-0.00
+UI|"Processing your request" shown|21:27:09.80|1.21
+UI|Message: Success notification. Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" |21:29:08.88|120.28
+UI|"Processing your request" gone|21:29:08.88|120.29
+UI|Message: Success notification. Quote Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000 wa|21:30:15.13|186.53
+UI|"was synced to its Opportunity" shown|21:30:15.14|186.54
+UI|Calculation done (screen free)|21:29:08.88|120.29
+UI|Sync done (synced message)|21:30:15.14|186.54
+MSG| Success notification. Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated.
+MSG| Success notification. Quote Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000 was synced to its Opportunity
+WAIT | idle after 24 s
+SYS | click|21:27:08
+SYS | Quote lines written|15000|21:27:32|21:29:04|116
+SYS | Quote header updated|1|21:30:27|21:30:27|199
+SYS | Opp products created|15000|21:29:28|21:30:14|186
+SYS | Opportunity updated (synced quote this quote, Amount 1504100.00)|1|21:30:31|21:30:31|203
+SYS | Background job PSTBaseJob (Completed)|1|21:27:09|21:29:09|121
+SYS | Background job PSTConfig (Completed)|1|21:27:17|21:27:20|12
+SYS | Background job PSTPrice (Completed)|1|21:27:20|21:27:29|21
+SYS | Background job PSTPersist (Completed)|1|21:27:29|21:29:09|121
+SYS | Background job QuoteToOpportunitySync (Completed)|1|21:29:27|21:30:15|187
+SYS | Background job QuoteToOpportunitySync (Completed)|1|21:30:27|21:30:31|203

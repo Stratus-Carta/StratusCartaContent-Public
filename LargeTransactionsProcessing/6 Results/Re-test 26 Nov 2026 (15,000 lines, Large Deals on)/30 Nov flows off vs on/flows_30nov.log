@@ -1,0 +1,391 @@
+WAIT | idle after 12 s
+=== flows off 10:51:37
+ ›   Warning: @salesforce/cli update available from 2.150.6 to 2.159.7.
+ ›   Warning: @salesforce/cli update available from 2.150.6 to 2.159.7.
+FLOWS [('Quote_Resync_Clean_Sync', None), ('Quote_Resync_Request_Lock', None)]
+=== flows off | 1000 lines | line1 | 10:51:46
+WAIT | idle after 11 s
+BEFORE|server total 104100|qty1 4|calc CompletedWithPricing|screen total £104,100.00|screen qty1 4.00
+BEFORE|quote syncing (IsSyncing): True
+SETUP|Quantity 4 -> 5 (line 1 only)
+EV|10:52:27.05|0.07|CLICKED Save
+EV|10:52:27.09|0.10|TAB A MESSAGE: "Loading..."
+EV|10:52:27.09|0.11|TAB A spinner (dots) shown
+EV|10:52:30.19|3.21|TAB A "Processing your request" shown
+EV|10:52:30.56|3.58|TAB A MESSAGE: "Processing your request. You can’t make any changes until that’s done. You can leave this page and check back here to see when it’s finished."
+EV|10:52:31.44|4.46|SERVER: Grand Total £104,100.00; line 1 Qty 4; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [PSTBaseJob:Submitted]
+EV|10:52:38.13|11.15|SERVER: Grand Total £104,100.00; line 1 Qty 4; CalculationStatus ConfigurationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTConfig:InProgress]
+EV|10:52:42.64|15.65|TAB B MESSAGE (after reload): "Loading..."
+EV|10:52:44.75|17.76|PROBE tab B: reload started 10.1 s; Grand Total £104,100.00; line 1 Qty 4.00; editable False; processing banner True
+EV|10:52:45.90|18.91|SERVER: Grand Total £104,100.00; line 1 Qty 4; CalculationStatus ConfigurationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|10:52:53.60|26.61|PROBE tab B: reload started 19.8 s; Grand Total £104,100.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:52:54.67|27.68|SERVER: Grand Total £104,100.00; line 1 Qty 4; CalculationStatus QueuedForSaving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|10:52:56.39|29.41|TAB A MESSAGE: "Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|10:52:56.41|29.43|TAB A "Processing your request" gone
+EV|10:52:57.62|30.63|TAB A MESSAGE: "Success notification.Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|10:53:01.87|34.88|PROBE tab B: reload started 28.7 s; Grand Total £104,200.00; line 1 Qty 5.00; editable True; processing banner False
+EV|10:53:02.41|35.43|SERVER: Grand Total £104,200.00; line 1 Qty 5; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|10:53:02.43|35.45|CHECKPOINT server values changed: total £104,200.00, line 1 Qty 5
+EV|10:53:02.43|35.45|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £104,200.00, line 1 Qty 5
+EV|10:53:02.43|35.45|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|10:53:10.62|43.63|PROBE tab B: reload started 36.9 s; Grand Total £104,200.00; line 1 Qty Editable; editable True; processing banner False
+EV|10:53:10.62|43.63|CHECKPOINT new Grand Total shown after reload
+EV|10:53:10.62|43.63|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 44.31
+WAIT | idle after 11 s
+SYS | click|10:52:26
+SYS | Quote lines written|1000|10:52:52|10:52:53|27
+SYS | Quote header updated|1|10:52:55|10:52:55|29
+SYS | Background job PSTBaseJob (Completed)|1|10:52:30|10:52:56|30
+SYS | Background job PSTConfig (Completed)|1|10:52:32|10:52:44|18
+SYS | Background job PSTPrice (Completed)|1|10:52:44|10:52:48|22
+SYS | Background job PSTPersist (Completed)|1|10:52:48|10:52:56|30
+=== flows off | 1000 lines | reprice | 10:53:23
+WAIT | idle after 11 s
+BEFORE|server total 104200|qty1 5|calc CompletedWithPricing|screen total £104,200.00|screen qty1 5.00
+BEFORE|quote syncing (IsSyncing): True
+EV|10:53:56.10|0.11|CLICKED Reprice All
+EV|10:53:56.13|0.14|TAB A MESSAGE: "Loading..."
+EV|10:53:56.13|0.14|TAB A spinner (dots) shown
+EV|10:53:56.14|0.15|TAB A "Refreshing prices and validating configuration" shown
+EV|10:53:57.01|1.02|TAB A MESSAGE: "Processing your request. You can’t make any changes until that’s done. You can leave this page and check back here to see when it’s finished."
+EV|10:53:57.02|1.03|TAB A "Refreshing prices and validating configuration" gone
+EV|10:53:57.02|1.04|TAB A "Processing your request" shown
+EV|10:54:00.26|4.28|SERVER: Grand Total £104,200.00; line 1 Qty 5; CalculationStatus ContextHydrationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress]
+EV|10:54:05.96|9.97|SERVER: Grand Total £104,200.00; line 1 Qty 5; CalculationStatus QueuedForSaving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|10:54:11.62|15.63|TAB B MESSAGE (after reload): "Loading..."
+EV|10:54:12.50|16.51|TAB A "Processing your request" gone
+EV|10:54:12.66|16.67|SERVER: Grand Total £104,200.00; line 1 Qty 5; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|10:54:12.78|16.79|TAB A MESSAGE: "Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|10:54:13.22|17.23|TAB B MESSAGE (on edit attempt): "Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|10:54:13.97|17.98|TAB A MESSAGE: "Success notification.Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|10:54:13.73|17.74|PROBE tab B: reload started 10.2 s; Grand Total £104,200.00; line 1 Qty 5.00; editable False; processing banner True
+EV|10:54:18.35|22.36|SERVER: Grand Total £104,200.00; line 1 Qty 5; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|10:54:18.50|22.52|CHECKPOINT server calculation complete (CompletedWithPricing): total £104,200.00
+EV|10:54:18.50|22.52|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £104,200.00, line 1 Qty 5
+EV|10:54:18.51|22.52|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|10:54:22.49|26.50|PROBE tab B: reload started 19.8 s; Grand Total £104,200.00; line 1 Qty 5.00; editable True; processing banner False
+EV|10:54:22.49|26.50|CHECKPOINT new Grand Total shown after reload
+EV|10:54:22.49|26.50|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 35.95
+WAIT | idle after 11 s
+SYS | click|10:53:55
+SYS | Quote lines written|1000|10:54:07|10:54:08|13
+SYS | Quote header updated|1|10:54:12|10:54:12|17
+SYS | Background job PSTBaseJob (Completed)|1|10:53:56|10:54:12|17
+SYS | Background job PSTPrice (Completed)|1|10:54:00|10:54:02|7
+SYS | Background job PSTPersist (Completed)|1|10:54:02|10:54:12|17
+WAIT | idle after 11 s
+=== flows off | 15000 lines | line1 | 10:54:56
+WAIT | idle after 12 s
+BEFORE|server total 1504100|qty1 4|calc CompletedWithPricing|screen total £1,504,100.00|screen qty1 4.00
+BEFORE|quote syncing (IsSyncing): True
+SETUP|Quantity 4 -> 5 (line 1 only)
+EV|10:55:34.35|0.05|CLICKED Save
+EV|10:55:34.39|0.08|TAB A MESSAGE: "Loading..."
+EV|10:55:34.39|0.09|TAB A spinner (dots) shown
+EV|10:55:35.59|1.28|TAB A MESSAGE: "Processing your request. You can’t make any changes until that’s done. You can leave this page and check back here to see when it’s finished."
+EV|10:55:35.60|1.29|TAB A "Processing your request" shown
+EV|10:55:37.12|2.81|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [PSTBaseJob:Submitted]
+EV|10:55:42.79|8.48|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus ContextHydrationInProgress; re-sync False/False; running jobs [PSTBaseJob:Submitted]
+EV|10:55:48.59|14.28|TAB B MESSAGE (after reload): "Loading..."
+EV|10:55:50.60|16.30|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus ContextHydrationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTConfig:InProgress]
+EV|10:55:50.71|16.40|PROBE tab B: reload started 8.7 s; Grand Total £1,504,100.00; line 1 Qty 4.00; editable False; processing banner True
+EV|10:55:57.37|23.06|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus ConfigurationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTConfig:InProgress]
+EV|10:55:59.52|25.21|PROBE tab B: reload started 18.5 s; Grand Total £1,504,100.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:56:04.09|29.78|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus PriceCalculationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|10:56:07.90|33.59|PROBE tab B: reload started 27.3 s; Grand Total £1,504,100.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:56:09.78|35.47|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|10:56:15.49|41.18|SERVER: Grand Total £1,504,100.00; line 1 Qty 5; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|10:56:15.75|41.44|CHECKPOINT server values changed: total £1,504,100.00, line 1 Qty 5
+EV|10:56:16.21|41.90|PROBE tab B: reload started 35.7 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:56:21.20|46.89|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|10:56:24.49|50.18|PROBE tab B: reload started 44.0 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:56:32.78|58.47|PROBE tab B: reload started 52.2 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:56:41.14|66.83|PROBE tab B: reload started 60.6 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:56:49.38|75.07|PROBE tab B: reload started 68.9 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:56:57.68|83.37|PROBE tab B: reload started 77.2 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:57:06.45|92.14|PROBE tab B: reload started 85.4 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:57:14.69|100.38|PROBE tab B: reload started 94.2 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:57:23.01|108.70|PROBE tab B: reload started 102.4 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:57:31.29|116.98|PROBE tab B: reload started 110.8 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:57:39.53|125.22|PROBE tab B: reload started 119.1 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:57:47.76|133.45|PROBE tab B: reload started 127.3 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:57:48.88|134.57|TAB A MESSAGE: "Success notification. Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|10:57:48.90|134.59|TAB A "Processing your request" gone
+EV|10:57:50.09|135.78|TAB A MESSAGE: "Success notification.Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|10:57:55.35|141.04|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|10:57:55.49|141.18|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £1,504,200.00, line 1 Qty 5
+EV|10:57:55.49|141.18|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|10:57:56.07|141.76|PROBE tab B: reload started 135.5 s; Grand Total £1,504,200.00; line 1 Qty 5.00; editable True; processing banner False
+EV|10:57:56.07|141.76|CHECKPOINT new Grand Total shown after reload
+EV|10:57:56.07|141.76|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 146.79
+WAIT | idle after 11 s
+SYS | click|10:55:34
+SYS | Quote lines written|15000|10:56:09|10:57:44|130
+SYS | Quote header updated|1|10:57:48|10:57:48|134
+SYS | Background job PSTBaseJob (Completed)|1|10:55:35|10:57:49|135
+SYS | Background job PSTConfig (Completed)|1|10:55:47|10:55:57|23
+SYS | Background job PSTPrice (Completed)|1|10:55:57|10:56:06|32
+SYS | Background job PSTPersist (Completed)|1|10:56:06|10:57:49|135
+=== flows off | 15000 lines | reprice | 10:58:13
+WAIT | idle after 11 s
+BEFORE|server total 1504200|qty1 5|calc CompletedWithPricing|screen total £1,504,200.00|screen qty1 5.00
+BEFORE|quote syncing (IsSyncing): True
+EV|10:58:47.54|0.11|CLICKED Reprice All
+EV|10:58:47.57|0.15|TAB A MESSAGE: "Loading..."
+EV|10:58:47.57|0.15|TAB A spinner (dots) shown
+EV|10:58:47.58|0.15|TAB A "Refreshing prices and validating configuration" shown
+EV|10:58:48.81|1.38|TAB A MESSAGE: "Processing your request. You can’t make any changes until that’s done. You can leave this page and check back here to see when it’s finished."
+EV|10:58:48.82|1.39|TAB A "Refreshing prices and validating configuration" gone
+EV|10:58:48.82|1.40|TAB A "Processing your request" shown
+EV|10:58:52.85|5.43|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus ContextHydrationInProgress; re-sync False/False; running jobs [PSTBaseJob:Submitted]
+EV|10:59:01.40|13.97|TAB B MESSAGE (after reload): "Loading..."
+EV|10:59:03.53|16.10|PROBE tab B: reload started 8.5 s; Grand Total £1,504,200.00; line 1 Qty 5.00; editable False; processing banner True
+EV|10:59:04.26|16.84|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus ContextHydrationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|10:59:10.95|23.53|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus PriceCalculationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|10:59:13.08|25.65|PROBE tab B: reload started 18.2 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:59:17.73|30.31|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus PriceCalculationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|10:59:21.89|34.46|PROBE tab B: reload started 27.7 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:59:23.42|36.00|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|10:59:30.71|43.28|PROBE tab B: reload started 36.5 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:59:39.57|52.14|PROBE tab B: reload started 45.3 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:59:47.93|60.50|PROBE tab B: reload started 54.2 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|10:59:56.22|68.79|PROBE tab B: reload started 62.5 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:00:04.49|77.06|PROBE tab B: reload started 70.9 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:00:12.76|85.33|PROBE tab B: reload started 79.1 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:00:21.57|94.14|PROBE tab B: reload started 87.4 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:00:30.33|102.90|PROBE tab B: reload started 96.2 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:00:39.30|111.87|PROBE tab B: reload started 105.0 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:00:48.04|120.61|PROBE tab B: reload started 113.9 s; Grand Total £1,504,200.00; line 1 Qty 5.00; editable False; processing banner True
+EV|11:00:56.32|128.89|PROBE tab B: reload started 122.7 s; Grand Total £1,504,200.00; line 1 Qty 5.00; editable False; processing banner True
+EV|11:01:03.45|136.02|TAB A MESSAGE: "Success notification. Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|11:01:03.46|136.03|TAB A "Processing your request" gone
+EV|11:01:04.14|136.71|TAB B MESSAGE (on edit attempt): "Success notification. Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|11:01:04.66|137.24|TAB A MESSAGE: "Success notification.Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|11:01:04.65|137.22|PROBE tab B: reload started 131.0 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:01:10.40|142.97|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|11:01:10.42|142.99|CHECKPOINT server calculation complete (CompletedWithPricing): total £1,504,200.00
+EV|11:01:10.42|142.99|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £1,504,200.00, line 1 Qty 5
+EV|11:01:10.42|143.00|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|11:01:12.97|145.54|PROBE tab B: reload started 139.3 s; Grand Total £1,504,200.00; line 1 Qty 5.00; editable True; processing banner False
+EV|11:01:12.97|145.54|CHECKPOINT new Grand Total shown after reload
+EV|11:01:12.97|145.54|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 148.61
+WAIT | idle after 11 s
+SYS | click|10:58:47
+SYS | Quote lines written|15000|10:59:17|11:00:58|131
+SYS | Quote header updated|1|11:01:02|11:01:02|135
+SYS | Background job PSTBaseJob (Completed)|1|10:58:48|11:01:04|137
+SYS | Background job PSTPrice (Completed)|1|10:59:02|10:59:14|27
+SYS | Background job PSTPersist (Completed)|1|10:59:14|11:01:03|136
+WAIT | idle after 11 s
+=== flows on 11:01:40
+ ›   Warning: @salesforce/cli update available from 2.150.6 to 2.159.7.
+ ›   Warning: @salesforce/cli update available from 2.150.6 to 2.159.7.
+FLOWS [('Quote_Resync_Clean_Sync', 2), ('Quote_Resync_Request_Lock', 3)]
+=== flows on | 1000 lines | line1 | 11:01:49
+WAIT | idle after 11 s
+BEFORE|server total 104200|qty1 5|calc CompletedWithPricing|screen total £104,200.00|screen qty1 5.00
+BEFORE|quote syncing (IsSyncing): True
+SETUP|Quantity 5 -> 6 (line 1 only)
+EV|11:02:28.93|0.07|CLICKED Save
+EV|11:02:28.96|0.10|TAB A MESSAGE: "Loading..."
+EV|11:02:28.96|0.11|TAB A spinner (dots) shown
+EV|11:02:31.43|2.57|TAB A MESSAGE: "Processing your request. You can’t make any changes until that’s done. You can leave this page and check back here to see when it’s finished."
+EV|11:02:31.44|2.58|TAB A "Processing your request" shown
+EV|11:02:36.62|7.76|SERVER: Grand Total £104,200.00; line 1 Qty 5; CalculationStatus QueuedForConfiguration; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|11:02:42.32|13.47|SERVER: Grand Total £104,200.00; line 1 Qty 5; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|11:02:42.90|14.04|TAB B MESSAGE (after reload): "Loading..."
+EV|11:02:45.00|16.14|PROBE tab B: reload started 8.5 s; Grand Total £104,200.00; line 1 Qty 5.00; editable False; processing banner True
+EV|11:02:46.46|17.61|TAB A MESSAGE: "Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|11:02:46.47|17.62|TAB A "Processing your request" gone
+EV|11:02:47.65|18.79|TAB A MESSAGE: "Success notification.Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|11:02:48.01|19.15|SERVER: Grand Total £104,300.00; line 1 Qty 6; CalculationStatus Saving; re-sync False/False; running jobs [none]
+EV|11:02:48.24|19.38|CHECKPOINT server values changed: total £104,300.00, line 1 Qty 6
+EV|11:02:48.24|19.38|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £104,300.00, line 1 Qty 6
+EV|11:02:48.24|19.39|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|11:02:51.66|22.80|TAB A MESSAGE: "Success notification. Quote Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000 was synced to its Opportunity"
+EV|11:02:52.87|24.01|TAB A MESSAGE: "Success notification..Quote Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000 was synced to its Opportunity"
+EV|11:02:53.80|24.94|PROBE tab B: reload started 18.2 s; Grand Total £104,300.00; line 1 Qty 6.00; editable True; processing banner False
+EV|11:02:53.80|24.94|CHECKPOINT new Grand Total shown after reload
+EV|11:02:53.80|24.94|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 25.58
+WAIT | idle after 56 s
+SYS | click|11:02:28
+SYS | Quote lines written|1000|11:02:40|11:02:42|14
+SYS | Quote header updated|1|11:03:49|11:03:49|81
+SYS | Opp products created|1000|11:02:49|11:02:51|23
+SYS | Opportunity updated (synced quote this quote, Amount 104300.00)|1|11:03:49|11:03:49|81
+SYS | Background job PSTBaseJob (Completed)|1|11:02:30|11:02:46|18
+SYS | Background job PSTConfig (Completed)|1|11:02:32|11:02:35|7
+SYS | Background job PSTPrice (Completed)|1|11:02:35|11:02:38|10
+SYS | Background job PSTPersist (Completed)|1|11:02:38|11:02:46|18
+SYS | Background job QuoteToOpportunitySync (Completed)|1|11:02:48|11:02:51|23
+SYS | Background job QuoteToOpportunitySync (Completed)|1|11:03:49|11:03:49|81
+=== flows on | 1000 lines | reprice | 11:03:52
+WAIT | idle after 11 s
+BEFORE|server total 104300|qty1 6|calc CompletedWithPricing|screen total £104,300.00|screen qty1 6.00
+BEFORE|quote syncing (IsSyncing): True
+EV|11:04:29.29|0.09|CLICKED Reprice All
+EV|11:04:29.32|0.12|TAB A MESSAGE: "Loading..."
+EV|11:04:29.32|0.13|TAB A spinner (dots) shown
+EV|11:04:29.33|0.13|TAB A "Refreshing prices and validating configuration" shown
+EV|11:04:30.51|1.32|TAB A MESSAGE: "Processing your request. You can’t make any changes until that’s done. You can leave this page and check back here to see when it’s finished."
+EV|11:04:30.52|1.32|TAB A "Refreshing prices and validating configuration" gone
+EV|11:04:30.53|1.33|TAB A "Processing your request" shown
+EV|11:04:34.64|5.44|SERVER: Grand Total £104,300.00; line 1 Qty 6; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|11:04:42.99|13.79|TAB A MESSAGE: "Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|11:04:43.00|13.80|TAB A "Processing your request" gone
+EV|11:04:43.42|14.23|SERVER: Grand Total £104,300.00; line 1 Qty 6; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|11:04:44.18|14.98|TAB A MESSAGE: "Success notification.Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|11:04:44.45|15.25|TAB B MESSAGE (after reload): "Loading..."
+EV|11:04:44.45|15.25|TAB B MESSAGE (after reload): "Success notification. Quote "Test Quote Line Counts W27 Pass2 Settings On CLAUDE PST - 1000" was updated."
+EV|11:04:46.56|17.36|PROBE tab B: reload started 9.7 s; Grand Total £104,300.00; line 1 Qty 6.00; editable False; processing banner False
+EV|11:04:49.08|19.89|SERVER: Grand Total £104,300.00; line 1 Qty 6; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [QuoteToOpportunitySync:InProgress]
+EV|11:04:54.74|25.55|SERVER: Grand Total £104,300.00; line 1 Qty 6; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|11:04:54.94|25.74|CHECKPOINT server calculation complete (CompletedWithPricing): total £104,300.00
+EV|11:04:54.94|25.74|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £104,300.00, line 1 Qty 6
+EV|11:04:54.94|25.74|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|11:04:55.28|26.08|PROBE tab B: reload started 19.4 s; Grand Total £104,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:04:55.28|26.08|CHECKPOINT new Grand Total shown after reload
+EV|11:04:55.28|26.08|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 31.31
+WAIT | idle after 11 s
+SYS | click|11:04:29
+SYS | Quote lines written|1000|11:04:37|11:04:39|10
+SYS | Quote header updated|1|11:04:42|11:04:42|13
+SYS | Opp products updated|1000|11:04:44|11:04:52|23
+SYS | Opportunity updated (synced quote this quote, Amount 104300.00)|1|11:04:52|11:04:52|23
+SYS | Background job PSTBaseJob (Completed)|1|11:04:30|11:04:42|13
+SYS | Background job PSTPrice (Completed)|1|11:04:33|11:04:35|6
+SYS | Background job PSTPersist (Completed)|1|11:04:35|11:04:42|13
+SYS | Background job QuoteToOpportunitySync (Completed)|1|11:04:42|11:04:52|23
+WAIT | idle after 11 s
+=== flows on | 15000 lines | line1 | 11:05:24
+WAIT | idle after 11 s
+BEFORE|server total 1504200|qty1 5|calc CompletedWithPricing|screen total £1,504,200.00|screen qty1 5.00
+BEFORE|quote syncing (IsSyncing): True
+SETUP|Quantity 5 -> 6 (line 1 only)
+EV|11:05:57.55|0.04|CLICKED Save
+EV|11:05:57.59|0.07|TAB A MESSAGE: "Loading..."
+EV|11:05:57.59|0.08|TAB A spinner (dots) shown
+EV|11:05:58.79|1.28|TAB A MESSAGE: "Processing your request. You can’t make any changes until that’s done. You can leave this page and check back here to see when it’s finished."
+EV|11:05:58.81|1.30|TAB A "Processing your request" shown
+EV|11:06:01.16|3.65|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [PSTBaseJob:Submitted]
+EV|11:06:06.88|9.37|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus ContextHydrationInProgress; re-sync False/False; running jobs [PSTBaseJob:Submitted]
+EV|11:06:11.96|14.44|TAB B MESSAGE (after reload): "Loading..."
+EV|11:06:13.59|16.08|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus QueuedForConfiguration; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTConfig:InProgress]
+EV|11:06:14.06|16.54|PROBE tab B: reload started 8.9 s; Grand Total £1,504,200.00; line 1 Qty 5.00; editable False; processing banner True
+EV|11:06:20.39|22.87|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus PriceCalculationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|11:06:22.82|25.30|PROBE tab B: reload started 18.6 s; Grand Total £1,504,200.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:06:28.15|30.63|SERVER: Grand Total £1,504,200.00; line 1 Qty 5; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|11:06:31.56|34.04|PROBE tab B: reload started 27.3 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:06:33.83|36.32|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|11:06:34.09|36.58|CHECKPOINT server values changed: total £1,504,300.00, line 1 Qty 6
+EV|11:06:39.89|42.37|PROBE tab B: reload started 36.1 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:06:48.65|51.13|PROBE tab B: reload started 44.4 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:06:57.37|59.85|PROBE tab B: reload started 53.2 s; Grand Total £1,504,300.00; line 1 Qty 6.00; editable False; processing banner True
+EV|11:07:06.17|68.65|PROBE tab B: reload started 61.9 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:07:38.27|100.75|PROBE tab B: error Page.goto: Timeout 30000ms exceeded.
+EV|11:08:10.28|132.76|PROBE tab B: error Page.goto: Timeout 30000ms exceeded.
+EV|11:08:31.16|153.65|TAB A MESSAGE: "Success notification. Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|11:08:31.17|153.66|TAB A "Processing your request" gone
+EV|11:08:32.40|154.89|TAB A MESSAGE: "Success notification.Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|11:08:42.28|164.76|PROBE tab B: error Page.goto: Timeout 30000ms exceeded.
+EV|11:08:58.39|180.87|PROBE tab B: reload started 166.8 s; Grand Total £1,504,300.00; line 1 Qty 6.00; editable True; processing banner False
+EV|11:09:01.89|184.37|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus CompletedWithPricing; re-sync True/False; running jobs [QuoteToOpportunitySync:InProgress]
+EV|11:09:02.86|185.35|TAB A MESSAGE: "Success notification. Quote Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000 was synced to its Opportunity"
+EV|11:09:03.77|186.26|TAB A MESSAGE: "Success notification..Quote Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000 was synced to its Opportunity"
+EV|11:09:07.35|189.83|PROBE tab B: reload started 183.0 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:09:09.63|192.11|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus CompletedWithPricing; re-sync True/False; running jobs [none]
+EV|11:09:16.06|198.54|PROBE tab B: reload started 191.9 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:09:25.07|207.55|PROBE tab B: reload started 200.6 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:09:32.86|215.35|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|11:09:32.90|215.38|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £1,504,300.00, line 1 Qty 6
+EV|11:09:32.90|215.38|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|11:09:34.47|216.95|PROBE tab B: reload started 209.6 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:09:34.47|216.95|CHECKPOINT new Grand Total shown after reload
+EV|11:09:34.47|216.95|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 220.88
+WAIT | idle after 11 s
+SYS | click|11:05:57
+SYS | Quote lines written|15000|11:06:23|11:07:57|120
+SYS | Quote header updated|1|11:09:21|11:09:21|204
+SYS | Opp products created|15000|11:08:22|11:09:02|185
+SYS | Opportunity updated (synced quote this quote, Amount 1504300.00)|1|11:09:24|11:09:24|207
+SYS | Background job PSTBaseJob (Completed)|1|11:05:58|11:08:02|125
+SYS | Background job PSTConfig (Completed)|1|11:06:09|11:06:12|15
+SYS | Background job PSTPrice (Completed)|1|11:06:12|11:06:20|23
+SYS | Background job PSTPersist (Completed)|1|11:06:20|11:08:02|125
+SYS | Background job QuoteToOpportunitySync (Completed)|1|11:08:21|11:09:02|185
+SYS | Background job QuoteToOpportunitySync (Completed)|1|11:09:21|11:09:24|207
+=== flows on | 15000 lines | reprice | 11:09:51
+WAIT | idle after 11 s
+BEFORE|server total 1504300|qty1 6|calc CompletedWithPricing|screen total £1,504,300.00|screen qty1 6.00
+BEFORE|quote syncing (IsSyncing): True
+EV|11:10:26.53|0.07|CLICKED Reprice All
+EV|11:10:26.56|0.11|TAB A MESSAGE: "Loading..."
+EV|11:10:26.56|0.11|TAB A spinner (dots) shown
+EV|11:10:26.57|0.12|TAB A "Refreshing prices and validating configuration" shown
+EV|11:10:27.74|1.29|TAB A MESSAGE: "Processing your request. You can’t make any changes until that’s done. You can leave this page and check back here to see when it’s finished."
+EV|11:10:27.75|1.30|TAB A "Refreshing prices and validating configuration" gone
+EV|11:10:27.75|1.30|TAB A "Processing your request" shown
+EV|11:10:30.92|4.47|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus ContextHydrationInProgress; re-sync False/False; running jobs [PSTBaseJob:Submitted]
+EV|11:10:42.34|15.89|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus ContextHydrationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|11:10:42.36|15.90|TAB B MESSAGE (after reload): "Loading..."
+EV|11:10:44.50|18.04|PROBE tab B: reload started 9.8 s; Grand Total £1,504,300.00; line 1 Qty 6.00; editable False; processing banner True
+EV|11:10:49.06|22.61|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus PriceCalculationInProgress; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPrice:InProgress]
+EV|11:10:53.54|27.08|PROBE tab B: reload started 20.1 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:10:55.77|29.32|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus Saving; re-sync False/False; running jobs [PSTBaseJob:InProgress,PSTPersist:InProgress]
+EV|11:11:02.50|36.04|PROBE tab B: reload started 29.1 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:11:11.48|45.02|PROBE tab B: reload started 38.1 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:11:19.97|53.51|PROBE tab B: reload started 47.1 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:11:28.99|62.53|PROBE tab B: reload started 55.6 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:11:37.88|71.42|PROBE tab B: reload started 64.6 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:11:46.86|80.40|PROBE tab B: reload started 73.5 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:11:55.50|89.04|PROBE tab B: reload started 82.5 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:12:04.43|97.97|PROBE tab B: reload started 91.1 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:12:13.12|106.66|PROBE tab B: reload started 100.0 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:12:22.05|115.59|PROBE tab B: reload started 108.7 s; Grand Total £1,504,300.00; line 1 Qty 6.00; editable False; processing banner True
+EV|11:12:30.66|124.20|PROBE tab B: reload started 117.7 s; Grand Total £1,504,300.00; line 1 Qty Read-Only; editable False; processing banner True
+EV|11:12:36.84|130.39|TAB A MESSAGE: "Success notification. Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|11:12:36.86|130.40|TAB A "Processing your request" gone
+EV|11:12:37.65|131.19|TAB B MESSAGE (after reload): "Success notification. Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|11:12:38.01|131.56|TAB A MESSAGE: "Success notification.Quote "Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000" was updated."
+EV|11:12:39.73|133.27|PROBE tab B: reload started 126.3 s; Grand Total £1,504,300.00; line 1 Qty 6.00; editable True; processing banner False
+EV|11:12:42.31|135.86|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [QuoteToOpportunitySync:InProgress]
+EV|11:12:48.27|141.81|PROBE tab B: reload started 135.4 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:12:57.39|150.93|PROBE tab B: reload started 143.9 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:13:06.31|159.85|PROBE tab B: reload started 153.0 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:13:15.21|168.75|PROBE tab B: reload started 161.9 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:13:24.20|177.74|PROBE tab B: reload started 170.8 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:13:33.09|186.63|PROBE tab B: reload started 179.8 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:13:41.94|195.48|PROBE tab B: reload started 188.7 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:13:51.01|204.55|PROBE tab B: reload started 197.5 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:13:59.88|213.42|PROBE tab B: reload started 206.6 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:14:08.72|222.26|PROBE tab B: reload started 215.5 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:14:17.66|231.20|PROBE tab B: reload started 224.3 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:14:20.93|234.48|SERVER: Grand Total £1,504,300.00; line 1 Qty 6; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|11:14:21.05|234.60|CHECKPOINT server calculation complete (CompletedWithPricing): total £1,504,300.00
+EV|11:14:21.05|234.60|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £1,504,300.00, line 1 Qty 6
+EV|11:14:21.05|234.60|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|11:14:26.25|239.79|PROBE tab B: reload started 233.3 s; Grand Total £1,504,300.00; line 1 Qty Editable; editable True; processing banner False
+EV|11:14:26.25|239.79|CHECKPOINT new Grand Total shown after reload
+EV|11:14:26.25|239.79|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 240.42
+WAIT | idle after 11 s
+SYS | click|11:10:26
+SYS | Quote lines written|15000|11:10:51|11:12:31|125
+SYS | Quote header updated|1|11:12:36|11:12:36|130
+SYS | Opp products updated|15000|11:12:39|11:14:13|227
+SYS | Opportunity updated (synced quote this quote, Amount 1504300.00)|1|11:14:13|11:14:13|227
+SYS | Background job PSTBaseJob (Completed)|1|11:10:27|11:12:37|131
+SYS | Background job PSTPrice (Completed)|1|11:10:40|11:10:49|23
+SYS | Background job PSTPersist (Completed)|1|11:10:49|11:12:37|131
+SYS | Background job QuoteToOpportunitySync (Completed)|1|11:12:36|11:14:13|227
+ ›   Warning: @salesforce/cli update available from 2.150.6 to 2.159.7.
+ ›   Warning: @salesforce/cli update available from 2.150.6 to 2.159.7.
+FLOWS [('Quote_Resync_Clean_Sync', 2), ('Quote_Resync_Request_Lock', 3)]
+##### ALL DONE Mon Nov 30 11:14:45 +04 2026

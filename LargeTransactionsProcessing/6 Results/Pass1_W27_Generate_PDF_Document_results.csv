@@ -1,0 +1,15 @@
+Pass,Lines,Quote Id,Test,Click (Dubai),Result,UI screen free (s),System records written (s),Error shown at (s),Exact error message,System detail,Notes
+Pass 1,10,0Q0a3004d1nOTSCCA4,Generate PDF Document (Document Builder),12/11/2026 08:25:39,Passed,3.00,5,,,PDF Completed; 3 pages; 10 of 10 lines,
+Pass 1,150,0Q0a3004cyWQyYSCA1,Generate PDF Document (Document Builder),12/11/2026 08:26:56,Passed,2.22,8,,,PDF Completed; 13 pages; 150 of 150 lines,
+Pass 1,200,0Q0a3004cyWVAhUCAX,Generate PDF Document (Document Builder),12/11/2026 08:28:19,Passed,2.90,9,,,PDF Completed; 17 pages; 200 of 200 lines,
+Pass 1,500,0Q0a3004cyWZMqWCAX,Generate PDF Document (Document Builder),12/11/2026 08:29:38,Passed,3.33,26,,,PDF Completed; 40 pages; 500 of 500 lines,
+Pass 1,1000,0Q0a3004cyWdYzYCAV,Generate PDF Document (Document Builder),12/11/2026 08:30:53,Failed,4.60,,,"PDF creation incomplete: We couldn't generate the PDF for Quote … One of the pages has too many web elements. Open the document in PDF Preview to identify the page, remove unnecessary content, and then try again.",QuoteDocument Status Failed 6 s after Create PDF; no file,E23 (bell notification only; the toast said the request is being processed)
+Pass 1,1100,0Q0a3004cyWhl8aCAB,Generate PDF Document (Document Builder),12/11/2026 08:32:08,Failed,4.27,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 6 s after Create PDF; no file,E23
+Pass 1,1500,0Q0a3004cyWlxHcCAJ,Generate PDF Document (Document Builder),12/11/2026 08:33:20,Failed,4.79,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 6 s after Create PDF; no file,E23
+Pass 1,1700,0Q0a3004cyWq9QeCAJ,Generate PDF Document (Document Builder),12/11/2026 08:34:32,Failed,5.08,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 7 s after Create PDF; no file,E23
+Pass 1,1900,0Q0a3004cyWuLZgCAN,Generate PDF Document (Document Builder),12/11/2026 08:35:48,Failed,5.33,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 7 s after Create PDF; no file,E23
+Pass 1,2000,0Q0a3004cyWyXiiCAF,Generate PDF Document (Document Builder),12/11/2026 08:36:59,Failed,5.39,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 7 s after Create PDF; no file,E23
+Pass 1,3000,0Q0a3004cyX2jrkCAB,Generate PDF Document (Document Builder),12/11/2026 08:38:11,Failed,6.17,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 7 s after Create PDF; no file,E23; editor preview showed 2000 of 3000 lines
+Pass 1,8000,0Q0a3004cyX6w0mCAB,Generate PDF Document (Document Builder),12/11/2026 08:39:22,Failed,4.81,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 7 s after Create PDF; no file,E23; editor preview showed 2000 lines
+Pass 1,15000,0Q0a3004cyXB89oCAD,Generate PDF Document (Document Builder),12/11/2026 08:40:36,Failed,4.72,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 7 s after Create PDF; no file,E23; editor preview showed 2000 lines
+Pass 1,16000,0Q0a3004cyXFKIqCAP,Generate PDF Document (Document Builder),12/11/2026 08:41:49,Failed,5.86,,,PDF creation incomplete (as 1000),QuoteDocument Status Failed 6 s after Create PDF; no file,E23; editor preview showed 2000 lines

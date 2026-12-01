@@ -1,0 +1,26 @@
+##### 1900 lines 0Q0a3004ehH3c4GCAR
+MSG | Dialog: Cancel and close Sync Quote If you continue, you’ll replace all opportunity products with the quote line items. After a quote is synced, opportunity products and quote line items are updated automatically. CancelContinue
+WAIT | idle after 13 s
+=== Opp sync (Initiate Sync) (1900 lines) 
+UI  | Clicked Initiate Sync                         | 21:43:43.86  |    0.00 s
+UI  | Confirm dialog shown                          | 21:43:44.09  |    0.23 s
+UI  | Clicked Continue                              | 21:43:44.33  |    0.46 s
+UI  | UI: screen free (dialog closed, toast)        | 21:43:45.61  |    1.74 s
+UI  |   of which after Continue                     |              |    1.28 s
+MSG | Success notification. Quote Opportunity Sync is Initiated with AOT 16Pa3000LV15pI8
+SYS | click|21:43:44
+SYS | Quote header updated|1|21:43:44|21:43:44|0
+SYS | Opp products created|1900|21:43:45|21:43:49|5
+SYS | Opportunity updated (synced quote this quote, Amount 190000.00)|1|21:43:50|21:43:50|6
+SYS | Background job QuoteToOpportunitySync (Completed)|1|21:43:44|21:43:50|6
+=== order_test.py
+UI|Clicked Create Order|21:44:26.44|0.00
+UI|Wizard shown|21:44:28.43|1.99
+UI|Clicked Next|21:44:28.76|2.32
+UI|Screen free (wizard closed)|21:44:32.63|6.19
+WAIT | idle after 12 s
+SYS | click|21:44:28
+SYS | Order created (00000987)|1|21:44:31|21:44:31|3
+SYS | Order products created|1900|21:44:31|21:44:45|17
+SYS | Background job QuoteToOrderJob (Completed)|1|21:44:31|21:44:47|19
+##### DONE 1900

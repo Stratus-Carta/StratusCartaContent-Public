@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resync_Pending__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Set when the quote changes while a re-sync is still running. When that re-sync finishes, the class starts another one straight away, so no edit is missed.</description>
+    <label>Re-sync Pending</label>
+    <type>Checkbox</type>
+</CustomField>

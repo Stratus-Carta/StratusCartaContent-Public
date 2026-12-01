@@ -1,0 +1,76 @@
+=== timeline sync 16:44:00
+WAIT | idle after 12 s
+BEFORE|server total 1504100|qty1 4|calc CompletedWithPricing|screen total £1,504,100.00|screen qty1 4.00
+BEFORE|quote syncing (IsSyncing): True
+SETUP|Cancel Sync clicked; dialog: Cancel and close Stop syncing? If you stop syncing now, future updates to quote line items won’t be synced with the opportunity’s products. CancelContinue
+SETUP|after cancel: IsSyncing False
+EV|16:45:42.77|0.06|CLICKED Initiate Sync
+EV|16:45:42.84|0.13|CONFIRM dialog: Cancel and close Sync Quote If you continue, you’ll replace all opportunity products with the quote line items. After a quote is synced, opportunity products and quote line items are updated automatically. CancelContinue
+EV|16:45:42.88|0.16|TAB A MESSAGE: "Loading..."
+EV|16:45:42.88|0.16|TAB A MESSAGE: "Processing Cancel and close Sync Quote Syncing Quote… Loading"
+EV|16:45:42.88|0.16|TAB A MESSAGE: "Processing"
+EV|16:45:42.88|0.16|TAB A MESSAGE: "Syncing Quote…"
+EV|16:45:42.88|0.17|TAB A spinner (dots) shown
+EV|16:45:43.77|1.05|TAB A MESSAGE: "Success notification. Quote Opportunity Sync is Initiated with AOT 16Pa3000YTU8icK"
+EV|16:45:43.77|1.05|TAB A MESSAGE: "Cancel and close Sync Quote Syncing Quote… Start Quote To Opportunity Sync YOUR FLOW FINISHED"
+EV|16:45:45.04|2.32|TAB A MESSAGE: "Success notification.Quote Opportunity Sync is Initiated with AOT 16Pa3000YTU8icK"
+EV|16:45:54.83|12.12|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [QuoteToOpportunitySync:InProgress]
+EV|16:46:13.89|31.17|TAB B MESSAGE (after reload): "Loading..."
+EV|16:46:16.01|33.29|PROBE tab B: reload started 21.1 s; Grand Total £1,504,100.00; line 1 Qty 4.00; editable True; processing banner False
+EV|16:46:37.30|54.58|PROBE tab B: reload started 35.4 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:46:50.06|67.34|PROBE tab B: reload started 56.6 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:46:57.89|75.18|TAB A MESSAGE: "Success notification. Quote Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000 was synced to its Opportunity"
+EV|16:46:59.09|76.38|TAB A MESSAGE: "Success notification..Quote Test Quote 26 Nov Re-Test Large Deals On CLAUDE PST - 15000 was synced to its Opportunity"
+EV|16:47:01.87|79.15|PROBE tab B: reload started 69.4 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:47:06.34|83.62|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|16:47:06.44|83.73|CHECKPOINT server calculation complete (CompletedWithPricing): total £1,504,100.00
+EV|16:47:06.44|83.73|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £1,504,100.00, line 1 Qty 4
+EV|16:47:06.44|83.73|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|16:47:11.35|88.63|PROBE tab B: reload started 81.2 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:47:11.35|88.63|CHECKPOINT new Grand Total shown after reload
+EV|16:47:11.35|88.63|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 89.30
+WAIT | idle after 12 s
+SYS | click|16:45:42
+SYS | Quote header updated|1|16:45:43|16:45:43|1
+SYS | Opp products created|15000|16:45:46|16:46:43|61
+SYS | Opportunity updated (synced quote this quote, Amount 1504100.00)|1|16:46:57|16:46:57|75
+SYS | Background job QuoteToOpportunitySync (Completed)|1|16:45:43|16:46:59|77
+=== timeline order 16:47:27
+WAIT | idle after 11 s
+BEFORE|server total 1504100|qty1 4|calc CompletedWithPricing|screen total £1,504,100.00|screen qty1 4.00
+BEFORE|quote syncing (IsSyncing): True
+EV|16:48:11.08|0.07|CLICKED Create Order
+EV|16:48:12.92|1.91|order wizard shown
+EV|16:48:13.32|2.30|CLICKED Next (Create Single Order)
+EV|16:48:27.49|16.48|order wizard closed
+EV|16:48:27.53|16.51|TAB A MESSAGE: "Loading..."
+EV|16:48:27.53|16.51|TAB A MESSAGE: "Success notification. Order 00001017 created."
+EV|16:48:27.53|16.51|TAB A spinner (dots) shown
+EV|16:48:26.46|15.44|TAB B MESSAGE (after reload): "Loading..."
+EV|16:48:28.57|17.55|TAB A MESSAGE: "Success notification.Order 00001017 created."
+EV|16:48:28.57|17.55|PROBE tab B: reload started 9.7 s; Grand Total £1,504,100.00; line 1 Qty 4.00; editable True; processing banner False
+EV|16:48:31.98|20.97|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [QuoteToOrderJob:Submitted]
+EV|16:48:37.36|26.34|PROBE tab B: reload started 19.6 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:48:45.65|34.63|PROBE tab B: reload started 28.4 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:48:53.93|42.91|PROBE tab B: reload started 36.7 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:49:02.68|51.66|PROBE tab B: reload started 45.0 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:49:10.95|59.93|PROBE tab B: reload started 53.7 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:49:19.69|68.67|PROBE tab B: reload started 62.0 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:49:28.03|77.01|PROBE tab B: reload started 70.7 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:49:36.35|85.33|PROBE tab B: reload started 79.1 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:49:44.64|93.62|PROBE tab B: reload started 87.4 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:49:52.25|101.24|SERVER: Grand Total £1,504,100.00; line 1 Qty 4; CalculationStatus CompletedWithPricing; re-sync False/False; running jobs [none]
+EV|16:49:52.46|101.45|CHECKPOINT server calculation complete (CompletedWithPricing): total £1,504,100.00
+EV|16:49:52.46|101.45|CHECKPOINT server idle (no running jobs, calculation complete, no re-sync): final total £1,504,100.00, line 1 Qty 4
+EV|16:49:52.46|101.45|CHECKPOINT new Grand Total shown in tab A (no reload)
+EV|16:49:52.91|101.89|PROBE tab B: reload started 95.7 s; Grand Total £1,504,100.00; line 1 Qty Editable; editable True; processing banner False
+EV|16:49:52.91|101.89|CHECKPOINT new Grand Total shown after reload
+EV|16:49:52.91|101.89|CHECKPOINT line 1 Quantity editable again (new values on screen)
+END|elapsed 106.95
+WAIT | idle after 11 s
+SYS | click|16:48:11
+SYS | Order created (00001017)|1|16:48:27|16:48:27|16
+SYS | Order products created|15000|16:48:27|16:49:50|99
+SYS | Background job QuoteToOrderJob (Completed)|1|16:48:27|16:49:51|100
+##### ALL DONE Fri Nov 27 16:50:10 +04 2026

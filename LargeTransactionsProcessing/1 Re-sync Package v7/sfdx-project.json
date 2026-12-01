@@ -1,0 +1,6 @@
+{
+  "packageDirectories": [{ "path": "force-app", "default": true }],
+  "name": "large-deal-resync",
+  "namespace": "",
+  "sourceApiVersion": "68.0"
+}
