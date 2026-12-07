@@ -1,0 +1,40 @@
+.banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    margin: 0 0 0.75rem;
+    border-radius: 0.25rem;
+    line-height: 1.25rem;
+}
+.message {
+    flex: 1;
+    white-space: normal;
+}
+.banner_working {
+    background: #eef4ff;
+    border: 1px solid #0176d3;
+}
+.banner_done {
+    background: #ebf7e6;
+    border: 1px solid #2e844a;
+}
+.banner_error {
+    background: #fef1ee;
+    border: 1px solid #ba0517;
+}
+.spinner {
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+    margin-top: 0.125rem;
+    border: 2px solid #b0c4df;
+    border-top-color: #0176d3;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
