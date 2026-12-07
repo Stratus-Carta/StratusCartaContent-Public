@@ -228,8 +228,7 @@ private class SC_ConfigureLocationTest {
             new List<Id>{ product('Test Bundle').Id }, ids(locs, 1)
         );
         Assert.areEqual('Test Bundle', labels.get('products'), 'Product name');
-        Assert.isTrue(labels.get('locations').contains('2 Second St'), 'Street when set');
-        Assert.isTrue(labels.get('locations').contains('Site C'), 'Name when no street');
+        Assert.areEqual('Site B, Site C', labels.get('locations'), 'Location names');
         Map<String, String> empty = SC_ConfigureLocationController.getCopyLabels(null, null);
         Assert.areEqual('', empty.get('products'), 'Nothing asked, nothing returned');
     }

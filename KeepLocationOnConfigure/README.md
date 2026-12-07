@@ -31,7 +31,7 @@ configuration and pricing and configuration rules run for each copy, but nobody 
 |---|---|---|
 | `sc_locationSync` | LWC on the configurator flow screen | Invisible. Publishes `valueChanged` with `SalesTransactionRecipient` for every new line on `lightning__productConfigurator_notification`, so Save & Exit saves the lines on the first selected location. With several locations, hands the copy request to the banner when the configurator closes. |
 | `sc_copyBus` | LWC module | Shared state on the page: the locations selected in Browse Catalogs, and the copy request. |
-| `sc_copyStatusBanner` | LWC on the Browse Catalogs product screen | Remembers the locations selected in the location picker (`lightning__commsSalesMessageChannel`, `SELECTED_RECIPIENT_IDS`). After Save & Exit, waits for the save, calls the copy and shows progress. |
+| `sc_copyStatusBanner` | LWC on the Browse Catalogs product screen | Remembers the selected locations: listens for `SELECTED_RECIPIENT_IDS` on `lightning__commsSalesMessageChannel`, and on load asks for the current selection with `LOCATION_TAB_LOADED`, as the standard picker does. After Save & Exit, waits for the save, calls the copy and shows progress. |
 | `SC_ConfigureLocationController` | Apex | Entry points for the LWCs: `getContext`, `isSaved`, `copyNow`, `queueCopies` (background fallback), `getCopyLabels`. |
 | `SC_ConfigureLocationCopyQueueable` | Apex | Finds the bundle just saved and places one exact copy per other location in one Place Sales Transaction call. |
 | `SC_ConfigureLocationTest` | Apex test | Tests for both classes. |

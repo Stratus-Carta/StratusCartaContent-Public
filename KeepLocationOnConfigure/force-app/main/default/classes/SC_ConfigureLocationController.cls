@@ -99,7 +99,7 @@ public with sharing class SC_ConfigureLocationController {
 
     /**
      * Names for the banner text "Adding <products> to <locations>".
-     * @return products (names) and locations (street of each location, else its name).
+     * @return products and locations (names, as shown in the quote's Recipient/Group column).
      */
     @AuraEnabled(cacheable=true)
     public static Map<String, String> getCopyLabels(List<Id> productIds, List<Id> recipientIds) {
@@ -112,10 +112,10 @@ public with sharing class SC_ConfigureLocationController {
         }
         if (recipientIds != null && !recipientIds.isEmpty()) {
             for (QuoteLineItemRecipient recipient : [
-                SELECT Name, ServiceStreet FROM QuoteLineItemRecipient
+                SELECT Name FROM QuoteLineItemRecipient
                 WHERE Id IN :recipientIds WITH USER_MODE ORDER BY CreatedDate, Id
             ]) {
-                locations.add(String.isNotBlank(recipient.ServiceStreet) ? recipient.ServiceStreet : recipient.Name);
+                locations.add(recipient.Name);
             }
         }
         return new Map<String, String>{

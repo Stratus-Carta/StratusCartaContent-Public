@@ -1,5 +1,5 @@
 import { LightningElement, api, wire } from 'lwc';
-import { MessageContext, subscribe, unsubscribe, APPLICATION_SCOPE } from 'lightning/messageService';
+import { MessageContext, publish, subscribe, unsubscribe, APPLICATION_SCOPE } from 'lightning/messageService';
 import { notifyRecordUpdateAvailable } from 'lightning/uiRecordApi';
 import { RefreshEvent } from 'lightning/refresh';
 import { getFocusedTabInfo, refreshTab } from 'lightning/platformWorkspaceApi';
@@ -17,15 +17,20 @@ const POLL_TRIES = 10;
 /** Tries of copyNow once the save is seen (the quote can still be locked for a moment). */
 const COPY_TRIES = 5;
 const DONE_VISIBLE_MILLIS = 8000;
-/** Message the standard location picker publishes with the current selection. */
+/** The standard location list publishes the selected locations with this action... */
 const SELECTED_RECIPIENTS_ACTION = 'SELECTED_RECIPIENT_IDS';
+/** ...when the selection changes, and when a location picker asks for it with this one. */
+const LOCATION_TAB_LOADED_ACTION = 'LOCATION_TAB_LOADED';
 const LOCATION = 'Location';
 
 /**
  * Keep Location on Configure: banner on the Browse Catalogs (Product Discovery) product screen.
  *
- * 1. Listens to the location picker (lightning__commsSalesMessageChannel, SELECTED_RECIPIENT_IDS) and keeps
- *    the selected locations in c/sc_copyBus, where sc_locationSync reads them when the configurator opens.
+ * 1. Keeps the selected locations in c/sc_copyBus, where sc_locationSync reads them when the configurator
+ *    opens. The standard location list (the quote's Locations tab, and the Manage dialog in Browse Catalogs)
+ *    publishes SELECTED_RECIPIENT_IDS on lightning__commsSalesMessageChannel when the selection changes and
+ *    when a location picker asks for it (LOCATION_TAB_LOADED). The banner listens, and asks once on load the
+ *    same way the standard picker does, because the picker's own request is answered before the banner exists.
  * 2. When the configurator closes with more than one location selected, sc_locationSync hands over the copy.
  *    The banner checks silently every second whether Salesforce has saved the bundle (so Cancel shows
  *    nothing), then shows "Adding <product> to <locations>…", calls copyNow and shows the result.
@@ -49,13 +54,14 @@ export default class Sc_copyStatusBanner extends LightningElement {
     @wire(MessageContext) messageContext;
 
     connectedCallback() {
-        // Subscribe at once so the picker's first message is not missed.
         this.subscription = subscribe(
             this.messageContext,
             COMMS_SALES_CHANNEL,
             (message) => this.handlePickerMessage(message),
             { scope: APPLICATION_SCOPE }
         );
+        // Ask the location list for the current selection (the same request the standard picker makes).
+        publish(this.messageContext, COMMS_SALES_CHANNEL, { action: LOCATION_TAB_LOADED_ACTION, message: {} });
         this.unregister = onCopyRequest((request) => this.start(request));
     }
 
