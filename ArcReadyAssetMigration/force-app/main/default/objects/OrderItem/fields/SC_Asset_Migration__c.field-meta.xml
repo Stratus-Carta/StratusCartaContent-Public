@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SC_Asset_Migration__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Marks a line of a migration order created by ARC Activator.</description>
+    <inlineHelpText>Marks a line of a migration order created by ARC Activator.</inlineHelpText>
+    <label>Asset Migration</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

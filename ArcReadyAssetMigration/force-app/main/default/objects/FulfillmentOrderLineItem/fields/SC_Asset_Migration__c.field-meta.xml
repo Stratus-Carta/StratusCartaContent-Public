@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SC_Asset_Migration__c</fullName>
+    <description>True when the fulfillment line comes from a migration order (Order.SC_Asset_Migration__c). Mapped to a context tag on the fulfillment-line node so DRO scenario rules can skip billing and provisioning for migration orders.</description>
+    <formula>FulfillmentOrder.Order.SC_Asset_Migration__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Read-only. Comes from the order's Asset Migration flag.</inlineHelpText>
+    <label>Asset Migration</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

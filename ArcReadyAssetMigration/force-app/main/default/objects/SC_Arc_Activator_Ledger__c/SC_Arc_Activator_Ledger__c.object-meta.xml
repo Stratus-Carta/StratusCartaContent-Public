@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>ARC Activator staging ledger: one row per migrated asset per run. Tracks where every asset is (Queued, In Progress, Completed, Failed, Skipped), the throwaway quote and order, and the error if any. All worker state lives here, so a stopped run resumes from the data.</description>
+    <enableActivities>false</enableActivities>
+    <enableBulkApi>true</enableBulkApi>
+    <enableFeeds>false</enableFeeds>
+    <enableHistory>false</enableHistory>
+    <enableReports>true</enableReports>
+    <enableSearch>false</enableSearch>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+    <label>ARC Activator Ledger</label>
+    <nameField>
+        <displayFormat>ARC-{000000}</displayFormat>
+        <label>Ledger Number</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>ARC Activator Ledger</pluralLabel>
+    <searchLayouts/>
+    <sharingModel>ReadWrite</sharingModel>
+    <visibility>Public</visibility>
+</CustomObject>

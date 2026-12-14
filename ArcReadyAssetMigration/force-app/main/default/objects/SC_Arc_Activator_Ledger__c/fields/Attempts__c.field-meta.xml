@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Attempts__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>Uncaught failures while this row was being processed. A row with attempts is retried on its own; at the configured maximum it is set to Failed.</description>
+    <externalId>false</externalId>
+    <label>Attempts</label>
+    <precision>3</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

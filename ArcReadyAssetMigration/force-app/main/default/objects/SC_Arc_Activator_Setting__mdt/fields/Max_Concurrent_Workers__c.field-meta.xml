@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Max_Concurrent_Workers__c</fullName>
+    <description>Account workers running at the same time. Default 20, clamped 1-50. Keep it under your org's concurrent long-running request limit.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Account workers running at the same time. Default 20, clamped 1-50. Keep it under your org's concurrent long-running request limit.</inlineHelpText>
+    <label>Max Concurrent Workers</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>
