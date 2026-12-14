@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Zero-change migration order submitted to DRO (throwaway, deleted by the cleanup batch).</description>
+    <label>Migration Order</label>
+    <referenceTo>Order</referenceTo>
+    <relationshipLabel>ARC Activator Ledger</relationshipLabel>
+    <relationshipName>SC_Arc_Activator_Ledger</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

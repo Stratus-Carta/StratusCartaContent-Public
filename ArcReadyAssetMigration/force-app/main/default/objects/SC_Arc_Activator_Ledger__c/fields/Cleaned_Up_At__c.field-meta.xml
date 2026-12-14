@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cleaned_Up_At__c</fullName>
+    <description>When the cleanup batch deleted the throwaway quote, order and fulfillment orders.</description>
+    <label>Cleaned Up At</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SC_Asset_Migration__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Marks a migration order created by ARC Activator (zero-change amendment). Excluded from order-activation automation; DRO skips billing and provisioning for it.</description>
+    <inlineHelpText>Marks a migration order created by ARC Activator (zero-change amendment). Excluded from order-activation automation; DRO skips billing and provisioning for it.</inlineHelpText>
+    <label>Asset Migration</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

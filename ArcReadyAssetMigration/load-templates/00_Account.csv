@@ -1,0 +1,4 @@
+Account_Key,Name,ParentAccount,RecordType,BillingStreet,BillingCity,BillingState,BillingPostalCode,BillingCountry
+NWC-DT,Northwind Coffee - Downtown,Northwind Coffee Co,Service,214 Congress Ave,Austin,TX,78701,US
+NWC-RS,Northwind Coffee - Riverside,Northwind Coffee Co,Service,1780 E Riverside Dr,Austin,TX,78741,US
+NWC-AP,Northwind Coffee - Airport,Northwind Coffee Co,Service,3600 Presidential Blvd,Austin,TX,78719,US
