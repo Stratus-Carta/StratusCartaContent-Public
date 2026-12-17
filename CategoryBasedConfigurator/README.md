@@ -1,6 +1,6 @@
 # Category Based Configurator
 
-Open a **different product configurator for the same product**, based on the category the rep is browsing in Revenue Cloud. From the Stratus Carta video *Dynamic Category Based Product Configurator Flow*.
+Open a **different product configurator for the same product**, based on the category the rep is browsing in Revenue Cloud. From the Stratus Carta video *Category Based Configurator*.
 
 In the video, a coffee company buys one broadband plan for a small café and a head office. The café gets a short guided flow, the head office gets the full configurator. Same product, no duplicate.
 
