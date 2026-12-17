@@ -1,0 +1,67 @@
+<template>
+    <div class="guide">
+        <header class="guide-header">
+            <p class="guide-product">{productName}</p>
+            <h2 class="guide-heading">{heading}</h2>
+        </header>
+
+        <template lwc:if={isReady}>
+            <lightning-progress-indicator current-step={currentStep} type="base" variant="base">
+                <template for:each={steps} for:item="step">
+                    <lightning-progress-step key={step.id} label={step.label} value={step.id}></lightning-progress-step>
+                </template>
+            </lightning-progress-indicator>
+
+            <p class="guide-progress">{progressLabel}</p>
+
+            <section class="guide-body">
+                <template lwc:if={question}>
+                    <h3 class="guide-question">{question.title}</h3>
+                    <div class="tiles">
+                        <template for:each={question.choices} for:item="choice">
+                            <button key={choice.id} type="button" class={choice.css} data-id={choice.id} aria-pressed={choice.selected} disabled={isBusy} onclick={handleChoice}>
+                                {choice.label}
+                            </button>
+                        </template>
+                    </div>
+                </template>
+
+                <template lwc:elseif={isExtrasStep}>
+                    <h3 class="guide-question">Anything extra?</h3>
+                    <div class="tiles">
+                        <template for:each={extras} for:item="extra">
+                            <button key={extra.id} type="button" class={extra.css} data-id={extra.id} aria-pressed={extra.selected} disabled={isBusy} onclick={handleExtra}>
+                                {extra.name}
+                                <span class="tile-note">{extra.action}</span>
+                            </button>
+                        </template>
+                    </div>
+                </template>
+
+                <template lwc:else>
+                    <h3 class="guide-question">Ready to add to the quote</h3>
+                    <dl class="review">
+                        <template for:each={review} for:item="line">
+                            <div key={line.id} class="review-line">
+                                <dt>{line.label}</dt>
+                                <dd>{line.value}</dd>
+                            </div>
+                        </template>
+                    </dl>
+                </template>
+            </section>
+
+            <div class="guide-actions">
+                <lightning-button label="Back" onclick={handleBack} disabled={isFirstStep}></lightning-button>
+                <template lwc:if={isReviewStep}></template>
+                <template lwc:else>
+                    <lightning-button label="Next" variant="brand" onclick={handleNext} disabled={isNextDisabled} class="slds-m-left_small"></lightning-button>
+                </template>
+            </div>
+        </template>
+
+        <template lwc:else>
+            <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+        </template>
+    </div>
+</template>

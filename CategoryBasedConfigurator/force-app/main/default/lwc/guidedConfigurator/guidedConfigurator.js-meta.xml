@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Guided Configurator</masterLabel>
+    <description>Asks a few questions, one per step, instead of showing the full product configurator. Place it on a product configurator flow screen, next to the Data Manager.</description>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="heading" type="String" role="inputOnly" label="Heading"/>
+            <property name="attributeNames" type="String" role="inputOnly" label="Attributes to ask" description="Attribute names, comma separated. Each one is a step."/>
+            <property name="includedOptions" type="String" role="inputOnly" label="Options always included" description="Component product names, comma separated."/>
+            <property name="offeredOptions" type="String" role="inputOnly" label="Options to offer" description="Component product names, comma separated. Shown as yes/no choices, off until the rep picks them. Every other optional component is left out."/>
+            <property name="attributeCategories" type="apex://ProductConfig.AttributeCategory[]" role="inputOnly" label="Attribute Categories" description="From the Data Manager."/>
+            <property name="optionGroups" type="apex://ProductConfig.OptionGroup[]" role="inputOnly" label="Option Groups" description="From the Data Manager."/>
+            <property name="isApiInProgress" type="Boolean" role="inputOnly" label="Is API In Progress" description="From the Data Manager."/>
+            <property name="isLastStep" type="Boolean" role="outputOnly" label="Is Last Step" description="True on the review step. Use it to show the price summary and the Save &amp; Exit footer."/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

@@ -1,0 +1,20 @@
+<!--
+    Add this field to the product list screen of your Discover Products flow
+    (the screen that holds runtime_revenue_products:prdLstContainer), for example
+    just before or after the Product List Page Container field.
+    recordId must be the flow's input variable that holds the quote Id.
+-->
+<fields>
+    <name>categoryListener</name>
+    <extensionName>c:productDiscoveryCategoryListener</extensionName>
+    <fieldType>ComponentInstance</fieldType>
+    <inputParameters>
+        <name>recordId</name>
+        <value>
+            <elementReference>recordId</elementReference>
+        </value>
+    </inputParameters>
+    <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+    <isRequired>true</isRequired>
+    <storeOutputAutomatically>true</storeOutputAutomatically>
+</fields>

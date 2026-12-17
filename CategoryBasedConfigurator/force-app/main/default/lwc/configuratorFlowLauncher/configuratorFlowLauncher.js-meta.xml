@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Configurator Flow Launcher</masterLabel>
+    <description>Opens the configurator flow mapped to the product and the category it was configured from.</description>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="configuratorContext" type="apex://ProductConfig.ConfiguratorContext" role="inputOnly" label="Configurator Context"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

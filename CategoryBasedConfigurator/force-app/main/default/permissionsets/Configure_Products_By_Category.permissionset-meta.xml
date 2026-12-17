@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>ConfiguratorRouterController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Lets sales users open the configurator mapped to the Product Discovery category they browse.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Configure Products By Category</label>
+</PermissionSet>
