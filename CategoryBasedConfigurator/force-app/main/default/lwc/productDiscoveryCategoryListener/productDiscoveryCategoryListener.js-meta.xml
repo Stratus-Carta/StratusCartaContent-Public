@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>66.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Product Discovery Category Listener</masterLabel>
+    <description>Stores the category browsed in Product Discovery for the Product Configurator Category Router.</description>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="recordId" type="String" role="inputOnly" label="Quote Id" description="Map to the flow's recordId."/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

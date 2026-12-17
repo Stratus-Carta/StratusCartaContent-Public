@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <!-- Example only. Replace the three values, rename the file, and copy it into force-app/main/default/customMetadata/. -->
+    <label>Example Product in Small Site Internet</label>
+    <protected>false</protected>
+    <values>
+        <field>ProductCode__c</field>
+        <value xsi:type="xsd:string">EXAMPLE_PRODUCT_CODE</value>
+    </values>
+    <values>
+        <field>CategoryName__c</field>
+        <value xsi:type="xsd:string">Small Site Internet</value>
+    </values>
+    <values>
+        <field>FlowApiName__c</field>
+        <value xsi:type="xsd:string">Example_Guided_Configurator</value>
+    </values>
+</CustomMetadata>

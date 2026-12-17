@@ -1,0 +1,82 @@
+.guide {
+    position: relative;
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 1rem;
+}
+.guide-header {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+.guide-product {
+    font-size: 0.875rem;
+    color: var(--slds-g-color-neutral-base-50, #747474);
+}
+.guide-heading {
+    font-size: 1.75rem;
+    line-height: 1.25;
+}
+.guide-progress {
+    margin-top: 0.5rem;
+    text-align: center;
+    font-size: 0.875rem;
+}
+.guide-body {
+    min-height: 13rem;
+    padding: 1.5rem 0 1rem;
+}
+.guide-question {
+    margin-bottom: 1.25rem;
+    font-size: 1.25rem;
+    text-align: center;
+}
+.tiles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+.tile {
+    flex: 0 1 11rem;
+    min-height: 6rem;
+    padding: 1rem;
+    border: 2px solid var(--slds-g-color-border-base-1, #c9c9c9);
+    border-radius: 0.75rem;
+    background: var(--slds-g-color-neutral-base-100, #fff);
+    font-size: 1.125rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.tile:hover:not(:disabled),
+.tile:focus-visible {
+    border-color: var(--slds-g-color-brand-base-50, #0176d3);
+}
+.tile-selected {
+    border-color: var(--slds-g-color-brand-base-50, #0176d3);
+    background: var(--slds-g-color-brand-base-95, #eef4ff);
+}
+.tile-note {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.8125rem;
+    font-weight: 400;
+}
+.review {
+    max-width: 30rem;
+    margin: 0 auto;
+}
+.review-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--slds-g-color-border-base-1, #e5e5e5);
+}
+.review-line dd {
+    font-weight: 600;
+    text-align: right;
+}
+.guide-actions {
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Which product configurator flow opens when a rep clicks Configure on a product, depending on the Product Discovery category it is listed in and configured from. Used by ConfiguratorRouterController for products assigned to Product_Configurator_Category_Router. With no match, the org default configurator opens.</description>
+    <label>Product Category Configurator Mapping</label>
+    <pluralLabel>Product Category Configurator Mappings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Mappings</fullName>
+    <columns>MasterLabel</columns>
+    <columns>ProductCode__c</columns>
+    <columns>CategoryName__c</columns>
+    <columns>FlowApiName__c</columns>
+    <columns>DeveloperName</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Mappings</label>
+</ListView>
