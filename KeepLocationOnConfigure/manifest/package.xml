@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	<types>
+		<members>SC_ConfigureLocationController</members>
+		<members>SC_ConfigureLocationCopyQueueable</members>
+		<members>SC_ConfigureLocationTest</members>
+		<name>ApexClass</name>
+	</types>
+	<types>
+		<members>SC_Product_Configurator</members>
+		<members>SC_Product_Discovery</members>
+		<name>Flow</name>
+	</types>
+	<types>
+		<members>sc_copyBus</members>
+		<members>sc_copyStatusBanner</members>
+		<members>sc_locationSync</members>
+		<name>LightningComponentBundle</name>
+	</types>
+	<types>
+		<members>SC_Keep_Location_on_Configure</members>
+		<name>PermissionSet</name>
+	</types>
+	<version>68.0</version>
+</Package>

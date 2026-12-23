@@ -1,0 +1,13 @@
+<template>
+    <template lwc:if={visible}>
+        <div class={bannerClass} role="status" aria-live="polite">
+            <template lwc:if={working}>
+                <span class="spinner" aria-hidden="true"></span>
+            </template>
+            <template lwc:else>
+                <lightning-icon icon-name={iconName} size="x-small" variant={iconVariant}></lightning-icon>
+            </template>
+            <span class="message">{message}</span>
+        </div>
+    </template>
+</template>
