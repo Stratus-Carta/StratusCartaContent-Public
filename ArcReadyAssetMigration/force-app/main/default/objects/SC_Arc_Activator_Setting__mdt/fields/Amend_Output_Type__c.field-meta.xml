@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amend_Output_Type__c</fullName>
+    <description>What the zero-change amendment creates. Quote: amend to a priced quote, then create the order from the quote (works where pricing runs on the quote side). Order (default): amend straight to an order, one call shorter; use it when your pricing procedure prices orders.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Order or Quote. Default Order.</inlineHelpText>
+    <label>Amend Output Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Quote</fullName>
+                <default>false</default>
+                <label>Quote</label>
+            </value>
+            <value>
+                <fullName>Order</fullName>
+                <default>true</default>
+                <label>Order</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

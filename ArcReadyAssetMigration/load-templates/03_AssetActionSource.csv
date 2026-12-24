@@ -1,0 +1,25 @@
+Source_Key,Action_Key,StartDate,TransactionDate,Quantity,UnitPrice,ListPrice,TotalLineAmount_Net,ProductAmount,TotalPrice,PricingTermCount,PeriodBoundary,Product_Code,SellingModel,ProrationPolicy,ServiceAccount,ExternalReference
+NWC-DT-GOLD-SRC,NWC-DT-GOLD-ACT,2024-03-15,2024-03-15T08:00:00Z,1,50,50,50,50,50,1,Anniversary,CCC_FIBER_BROADBAND_GOLD,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Downtown,NWC-DT-GOLD
+NWC-DT-STATICIP-SRC,NWC-DT-STATICIP-ACT,2024-03-15,2024-03-15T08:00:00Z,1,5,5,0,0,0,0,,CCC_STATIC_IP,One-Time,,Northwind Coffee - Downtown,NWC-DT-STATICIP
+NWC-DT-INSTALL-SRC,NWC-DT-INSTALL-ACT,2024-03-15,2024-03-15T08:00:00Z,1,20,20,0,0,0,0,,CCC_INSTALATION,One-Time,,Northwind Coffee - Downtown,NWC-DT-INSTALL
+NWC-DT-INSTANT-SRC,NWC-DT-INSTANT-ACT,2024-03-15,2024-03-15T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_INSTANT_CONNECT,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Downtown,NWC-DT-INSTANT
+NWC-DT-CONSTANT-SRC,NWC-DT-CONSTANT-ACT,2024-03-15,2024-03-15T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_CONSTANT_CONNECT,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Downtown,NWC-DT-CONSTANT
+NWC-DT-DDOS-SRC,NWC-DT-DDOS-ACT,2024-03-15,2024-03-15T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_DDOS_MIGRATION,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Downtown,NWC-DT-DDOS
+NWC-DT-SECURITY-SRC,NWC-DT-SECURITY-ACT,2024-03-15,2024-03-15T08:00:00Z,1,10,10,0,0,0,1,Anniversary,CCC_ENHANCED_SECURITY,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Downtown,NWC-DT-SECURITY
+NWC-DT-CPE-SRC,NWC-DT-CPE-ACT,2024-03-15,2024-03-15T08:00:00Z,1,10,10,0,0,0,1,Anniversary,CCC_CPE,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Downtown,NWC-DT-CPE
+NWC-RS-GOLD-SRC,NWC-RS-GOLD-ACT,2024-09-02,2024-09-02T08:00:00Z,1,50,50,50,50,50,1,Anniversary,CCC_FIBER_BROADBAND_GOLD,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Riverside,NWC-RS-GOLD
+NWC-RS-STATICIP-SRC,NWC-RS-STATICIP-ACT,2024-09-02,2024-09-02T08:00:00Z,1,5,5,0,0,0,0,,CCC_STATIC_IP,One-Time,,Northwind Coffee - Riverside,NWC-RS-STATICIP
+NWC-RS-INSTALL-SRC,NWC-RS-INSTALL-ACT,2024-09-02,2024-09-02T08:00:00Z,1,20,20,0,0,0,0,,CCC_INSTALATION,One-Time,,Northwind Coffee - Riverside,NWC-RS-INSTALL
+NWC-RS-INSTANT-SRC,NWC-RS-INSTANT-ACT,2024-09-02,2024-09-02T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_INSTANT_CONNECT,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Riverside,NWC-RS-INSTANT
+NWC-RS-CONSTANT-SRC,NWC-RS-CONSTANT-ACT,2024-09-02,2024-09-02T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_CONSTANT_CONNECT,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Riverside,NWC-RS-CONSTANT
+NWC-RS-DDOS-SRC,NWC-RS-DDOS-ACT,2024-09-02,2024-09-02T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_DDOS_MIGRATION,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Riverside,NWC-RS-DDOS
+NWC-RS-SECURITY-SRC,NWC-RS-SECURITY-ACT,2024-09-02,2024-09-02T08:00:00Z,1,10,10,0,0,0,1,Anniversary,CCC_ENHANCED_SECURITY,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Riverside,NWC-RS-SECURITY
+NWC-RS-CPE-SRC,NWC-RS-CPE-ACT,2024-09-02,2024-09-02T08:00:00Z,1,10,10,0,0,0,1,Anniversary,CCC_CPE,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Riverside,NWC-RS-CPE
+NWC-AP-GOLD-SRC,NWC-AP-GOLD-ACT,2025-02-10,2025-02-10T08:00:00Z,1,50,50,50,50,50,1,Anniversary,CCC_FIBER_BROADBAND_GOLD,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Airport,NWC-AP-GOLD
+NWC-AP-STATICIP-SRC,NWC-AP-STATICIP-ACT,2025-02-10,2025-02-10T08:00:00Z,1,5,5,0,0,0,0,,CCC_STATIC_IP,One-Time,,Northwind Coffee - Airport,NWC-AP-STATICIP
+NWC-AP-INSTALL-SRC,NWC-AP-INSTALL-ACT,2025-02-10,2025-02-10T08:00:00Z,1,20,20,0,0,0,0,,CCC_INSTALATION,One-Time,,Northwind Coffee - Airport,NWC-AP-INSTALL
+NWC-AP-INSTANT-SRC,NWC-AP-INSTANT-ACT,2025-02-10,2025-02-10T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_INSTANT_CONNECT,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Airport,NWC-AP-INSTANT
+NWC-AP-CONSTANT-SRC,NWC-AP-CONSTANT-ACT,2025-02-10,2025-02-10T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_CONSTANT_CONNECT,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Airport,NWC-AP-CONSTANT
+NWC-AP-DDOS-SRC,NWC-AP-DDOS-ACT,2025-02-10,2025-02-10T08:00:00Z,1,5,5,0,0,0,1,Anniversary,CCC_DDOS_MIGRATION,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Airport,NWC-AP-DDOS
+NWC-AP-SECURITY-SRC,NWC-AP-SECURITY-ACT,2025-02-10,2025-02-10T08:00:00Z,1,10,10,0,0,0,1,Anniversary,CCC_ENHANCED_SECURITY,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Airport,NWC-AP-SECURITY
+NWC-AP-CPE-SRC,NWC-AP-CPE-ACT,2025-02-10,2025-02-10T08:00:00Z,1,10,10,0,0,0,1,Anniversary,CCC_CPE,Evergreen - Monthly,Default Proration Policy,Northwind Coffee - Airport,NWC-AP-CPE

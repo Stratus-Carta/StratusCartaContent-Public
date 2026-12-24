@@ -1,0 +1,1 @@
+SELECT Run_Id__c, Status__c, Step__c, COUNT(Id) assets, MAX(Last_Step_At__c) lastStep FROM SC_Arc_Activator_Ledger__c GROUP BY Run_Id__c, Status__c, Step__c ORDER BY Run_Id__c DESC, Status__c
